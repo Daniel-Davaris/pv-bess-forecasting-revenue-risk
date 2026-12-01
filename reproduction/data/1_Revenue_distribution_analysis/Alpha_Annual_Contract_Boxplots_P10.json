@@ -1,0 +1,10 @@
+{
+  "source": "alpha_hourly_contract_price_risk_annual_inputs.npz",
+  "observations": "100 annual project net energy revenues per contract choice, including all hours.",
+  "contract": "One recurring hour, fixed pooled arithmetic mean market price applied to actual exports. Original dispatch and import costs retained.",
+  "box": "P10\u2013P90, median P50, whiskers P5\u2013P95, mean diamond. All mean/quantile calculations include all 100 years.",
+  "color": "Green if annual P10 exceeds merchant P10, red if lower, gray for baseline.",
+  "zoom": "Same annual boxes drawn again with y-axis 1.300m\u20131.385m; upper portions intentionally outside this zoom.",
+  "baseline_P10": 1320206.72052,
+  "change_from_previous_chart": "Uses annual project distributions, not daily hourly distributions; box edges changed from P25/P75 to P10/P90."
+}

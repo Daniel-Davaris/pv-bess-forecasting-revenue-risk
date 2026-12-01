@@ -1,0 +1,9 @@
+{
+  "source": "alpha_hourly_contract_price_risk_annual_inputs.npz",
+  "comparison": "Mean gross export receipts by hour versus change in annual net-revenue P50 when contracting that hour.",
+  "capture_price": "Total pooled spot export receipts / total settlement-adjusted exported MWh, separately by hour.",
+  "contract_price": "Pooled arithmetic mean hourly market price, not volume-weighted.",
+  "exact_identity": "Mean contract receipts - mean merchant receipts = mean annual exported MWh * (contract price - capture price).",
+  "p50_method": "numpy median of baseline annual net revenue minus selected-hour spot export receipts plus selected-hour fixed-price actual-volume receipts.",
+  "scope": "100 original scenarios, fixed dispatch and import costs; each P50 contracts just one hour. In-sample comparisons."
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "run": "Run 1",
+    "run_id": "NSW_20190101-20260701_8fc45d706a79",
+    "ml_model_version": "Monthly spike-aware residual stacker; frozen base models",
+    "source": "3_Analysis/5_Spike_dip_stacker_review/rolling_experiment/NSW_20190101-20260701_8fc45d706a79/rolling_predictions.parquet",
+    "sha256": "7c87d39f4445622d95a602cd00c63f3550849d407a53d7623595ca114231745e",
+    "forecast_origins": 35040,
+    "dependencies": {
+      "base_manifest_sha256": "5ac4c94a4848f54acb79add91f4a2f764d1f942a17492b7f538571df900cb323",
+      "ensemble_code_sha256": "97f7871da2774e5d1b1307c455e41bb01a05fde0709ae9f90374e10825239724",
+      "experiment_code_sha256": "516bfecfb36f95bf91c3159f7f921789c989181724422ffeb5dc2762188b8f65",
+      "observed_prices_sha256": "b179ae7c011e49f039607558a2d91e8007ccaaf01bdcff76e2549b2362146494",
+      "targets_sha256": "b733e65a59cddbfdee579ce73165e083af7f7a36a32bfe41d18656d40bf6a569"
+    },
+    "residual_stacker": {
+      "model_version": "Monthly spike-aware residual stacker; frozen base models",
+      "source": "3_Analysis/5_Spike_dip_stacker_review/spike_stacker_experiment/NSW_20190101-20260701_8fc45d706a79/predictions.parquet",
+      "sha256": "851afc03a829e3eaceb0049803e87823e6607ab667c2ded15abbe56b60376342",
+      "code_sha256": "d41c7e07d193de5e466db7dbf49be8d363dabebf0a9a77b6788b7397abf546fd",
+      "months": 24,
+      "base_components": "unchanged",
+      "event_calibrations": "unchanged"
+    }
+  },
+  {
+    "run": "Run 2",
+    "run_id": "NSW_20190101-20260701_dad9030248e2",
+    "ml_model_version": "Monthly spike-aware residual stacker; frozen base models",
+    "source": "3_Analysis/5_Spike_dip_stacker_review/rolling_experiment/NSW_20190101-20260701_dad9030248e2/rolling_predictions.parquet",
+    "sha256": "aefb85297f655897a141618bf1f6e7051ef118b9e69ad241354c73a2a2d5d265",
+    "forecast_origins": 35088,
+    "dependencies": {
+      "base_manifest_sha256": "1fed98e43ba2944ee5fe3b664f9fe9298c2689e61b7da43ff3fb4ff63ca717f5",
+      "ensemble_code_sha256": "97f7871da2774e5d1b1307c455e41bb01a05fde0709ae9f90374e10825239724",
+      "experiment_code_sha256": "516bfecfb36f95bf91c3159f7f921789c989181724422ffeb5dc2762188b8f65",
+      "observed_prices_sha256": "b179ae7c011e49f039607558a2d91e8007ccaaf01bdcff76e2549b2362146494",
+      "targets_sha256": "b733e65a59cddbfdee579ce73165e083af7f7a36a32bfe41d18656d40bf6a569"
+    },
+    "residual_stacker": {
+      "model_version": "Monthly spike-aware residual stacker; frozen base models",
+      "source": "3_Analysis/5_Spike_dip_stacker_review/spike_stacker_experiment/NSW_20190101-20260701_dad9030248e2/predictions.parquet",
+      "sha256": "87fd112f4ba5ee5679163e03b4831e874ab56c8cc225aafac2f70445a60cfe5a",
+      "code_sha256": "d41c7e07d193de5e466db7dbf49be8d363dabebf0a9a77b6788b7397abf546fd",
+      "months": 24,
+      "base_components": "unchanged",
+      "event_calibrations": "unchanged"
+    }
+  },
+  {
+    "run": "Run 3",
+    "run_id": "NSW_20190101-20260701_bbf05f310d25",
+    "ml_model_version": "Monthly spike-aware residual stacker; frozen base models",
+    "source": "3_Analysis/5_Spike_dip_stacker_review/rolling_experiment/NSW_20190101-20260701_bbf05f310d25/rolling_predictions.parquet",
+    "sha256": "c6c57fa002239cefb0a1917f50f63db754923eea07b81af692f7e51cbc21b036",
+    "forecast_origins": 8688,
+    "dependencies": {
+      "base_manifest_sha256": "b8897a309e4c917409036d868b578df913c31ae87151e160546835490f1cf9be",
+      "ensemble_code_sha256": "97f7871da2774e5d1b1307c455e41bb01a05fde0709ae9f90374e10825239724",
+      "experiment_code_sha256": "516bfecfb36f95bf91c3159f7f921789c989181724422ffeb5dc2762188b8f65",
+      "observed_prices_sha256": "b179ae7c011e49f039607558a2d91e8007ccaaf01bdcff76e2549b2362146494",
+      "targets_sha256": "b733e65a59cddbfdee579ce73165e083af7f7a36a32bfe41d18656d40bf6a569"
+    },
+    "residual_stacker": {
+      "model_version": "Monthly spike-aware residual stacker; frozen base models",
+      "source": "3_Analysis/5_Spike_dip_stacker_review/spike_stacker_experiment/NSW_20190101-20260701_bbf05f310d25/predictions.parquet",
+      "sha256": "e8f7ba6f6395818a1c29c0d539e8e060f2f62a2320ab4a22c98f0a9ca44f7681",
+      "code_sha256": "d41c7e07d193de5e466db7dbf49be8d363dabebf0a9a77b6788b7397abf546fd",
+      "months": 6,
+      "base_components": "unchanged",
+      "event_calibrations": "unchanged"
+    }
+  }
+]

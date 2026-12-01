@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "/home/ec2-user/energy-toolkit/1_ST_price_prediction/EPF/1_Dataset/Pre_processing/weather_data/NSW weather.csv": {
+      "bytes": 15554261,
+      "mtime_ns": 1791600663000000000
+    },
+    "/home/ec2-user/energy-toolkit/1_ST_price_prediction/EPF/1_Dataset/Pre_processing/weather_data/QLD weather.csv": {
+      "bytes": 15304921,
+      "mtime_ns": 1791600664000000000
+    },
+    "/home/ec2-user/energy-toolkit/1_ST_price_prediction/EPF/1_Dataset/Pre_processing/weather_data/SA weather.csv": {
+      "bytes": 15436976,
+      "mtime_ns": 1791600664000000000
+    },
+    "/home/ec2-user/energy-toolkit/1_ST_price_prediction/EPF/1_Dataset/Pre_processing/weather_data/VIC weather.csv": {
+      "bytes": 15744210,
+      "mtime_ns": 1791600671000000000
+    },
+    "__processor__": {
+      "sha256": "d36c497b14294cb6284204404b45eef8913569d176661d00c5b0555e77e87912"
+    }
+  },
+  "output": {
+    "bytes": 12908746,
+    "mtime_ns": 1791770426590935582
+  }
+}

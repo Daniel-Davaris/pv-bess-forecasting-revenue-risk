@@ -1,0 +1,8 @@
+# Subprocess environment — Python 3.11 (required by nemseer)
+# python3 -m venv venv-EPF-subprocess
+# Install with: pip install -r requirements-subprocess.txt
+# EC2 default: ~/venv_sub/bin/python (created/wired by setup_ec2.sh).
+# NEMSEER_PYTHON overrides the interpreter when another environment is needed.
+
+nemseer>=1.0.0
+pandas>=2.0.0            # subprocess code imports pandas directly

@@ -1,0 +1,237 @@
+Feature source,Feature function,Feature formula,normal,arcsinh,spikes,dips
+1 · Dispatch price,_add_arcsinh_price_lags,{region}_price_asinh_lag_{lag},17,19,14,13
+1 · Dispatch price,_add_arcsinh_price_lags,{region}_price_asinh_rmean_{window},22,18,25,55
+1 · Dispatch price,_add_cross_feats,doy_cos,161,138,115,164
+1 · Dispatch price,_add_cross_feats,doy_sin,137,124,95,57
+1 · Dispatch price,_add_cross_feats,sa_spread_live,220,222,225,223
+1 · Dispatch price,_add_lag_features,{region}_price_lag_{lag},2,2,2,2
+1 · Dispatch price,_add_long_range_features,{region}_price_annual_rmax_{window},38,58,78,71
+1 · Dispatch price,_add_long_range_features,{region}_price_annual_rmean_{window},34,46,63,43
+1 · Dispatch price,_add_long_range_features,{region}_price_annual_rstd_{window},33,43,58,38
+1 · Dispatch price,_add_long_range_features,{region}_price_annual_spike_{window},122,86,137,181
+1 · Dispatch price,_add_long_range_features,{region}_price_asinh_lag_annual_{offset},200,204,183,204
+1 · Dispatch price,_add_long_range_features,{region}_price_lag_annual_{offset},21,22,17,18
+1 · Dispatch price,_add_long_range_features,{region}_price_yoy_change,130,123,98,74
+1 · Dispatch price,_add_long_range_features,{region}_price_yoy_ratio,143,132,101,70
+1 · Dispatch price,_add_regime_features,{region}_price_neg_flag_{window},220,222,219,210
+1 · Dispatch price,_add_regime_features,{region}_price_pct_rank_{window},119,128,72,65
+1 · Dispatch price,_add_regime_features,{region}_price_q10_{window},48,32,55,61
+1 · Dispatch price,_add_regime_features,{region}_price_q90_{window},42,60,61,127
+1 · Dispatch price,_add_regime_features,{region}_price_spike_flag_{window},220,221,221,222
+1 · Dispatch price,_add_region_features,multi_region_spike,220,220,223,223
+1 · Dispatch price,_add_region_features,region_spike_count,219,218,217,219
+1 · Dispatch price,_add_region_features,{region}_price_vs_{other_region}_price_spread,90,99,57,36
+1 · Dispatch price,_add_region_features,{region}_price_vs_{other_region}_price_spread_lag_{lag},91,102,56,32
+1 · Dispatch price,_add_rolling_features,{region}_price_rmax_{window},11,12,13,16
+1 · Dispatch price,_add_rolling_features,{region}_price_rmean_{window},4,3,4,9
+1 · Dispatch price,_add_rolling_features,{region}_price_rmin_{window},8,8,11,4
+1 · Dispatch price,_add_rolling_features,{region}_price_rstd_{window},7,6,5,7
+1 · Dispatch price,_add_spike_predictors,{region}_price_accel_{window},64,56,26,29
+1 · Dispatch price,_add_spike_predictors,{region}_price_mom_{window},47,45,23,30
+1 · Dispatch price,_add_spike_predictors,{region}_price_neg_count_{window},109,136,135,68
+1 · Dispatch price,_add_spike_predictors,{region}_price_pct_rank_{window},118,135,92,85
+1 · Dispatch price,_add_spike_predictors,{region}_price_spike_count_{window},68,64,97,144
+1 · Dispatch price,_add_spike_predictors,{region}_price_spike_intensity_{window},46,38,49,122
+1 · Dispatch price,_add_time_features,dayofweek,100,92,184,126
+1 · Dispatch price,_add_time_features,dayofyear,89,52,145,142
+1 · Dispatch price,_add_time_features,dow_cos,40,26,107,31
+1 · Dispatch price,_add_time_features,dow_sin,146,142,201,83
+1 · Dispatch price,_add_time_features,hour,84,49,102,34
+1 · Dispatch price,_add_time_features,hour_cos,116,79,141,60
+1 · Dispatch price,_add_time_features,hour_sin,99,69,114,53
+1 · Dispatch price,_add_time_features,is_holiday,209,196,202,188
+1 · Dispatch price,_add_time_features,is_off_peak,204,206,210,150
+1 · Dispatch price,_add_time_features,is_offday,203,211,208,213
+1 · Dispatch price,_add_time_features,is_peak,214,205,216,217
+1 · Dispatch price,_add_time_features,is_shoulder,215,214,214,202
+1 · Dispatch price,_add_time_features,is_weekend,220,222,224,220
+1 · Dispatch price,_add_time_features,month,208,213,212,211
+1 · Dispatch price,_add_time_features,month_cos,213,208,209,215
+1 · Dispatch price,_add_time_features,month_sin,205,215,213,123
+1 · Dispatch price,_add_time_since_spike_features,{region}_price_hours_since_any_spike,220,222,225,223
+1 · Dispatch price,_add_time_since_spike_features,{region}_price_hours_since_spike_{threshold},23,23,24,48
+1 · Dispatch price,_add_time_since_spike_features,{region}_price_log1p_hours_since_spike_{threshold},217,217,218,218
+1 · Dispatch price,_add_time_since_spike_features,{region}_price_spike_{threshold}_last_{window}h,216,201,203,214
+1 · Dispatch price,_dispatch_price (retained source columns),{region}_price,41,25,64,97
+2 · Dispatch region sum,_add_cross_region_features,demand_share_{region},148,170,129,135
+2 · Dispatch region sum,_add_cross_region_features,neighbour_demand_{region},220,222,225,223
+2 · Dispatch region sum,_add_cross_region_features,neighbour_interchange_{region},220,222,225,223
+2 · Dispatch region sum,_add_cross_region_features,neighbour_reserve_margin_{region},85,84,75,54
+2 · Dispatch region sum,_add_cross_region_features,nem_avail_total,157,156,143,184
+2 · Dispatch region sum,_add_cross_region_features,nem_demand_total,178,74,119,201
+2 · Dispatch region sum,_add_cross_region_features,nem_reserve_margin,174,140,113,116
+2 · Dispatch region sum,_add_demand_dynamics_features,demand_lag_{region}_annual,115,103,103,162
+2 · Dispatch region sum,_add_demand_dynamics_features,demand_mom_{region}_{window},92,77,83,110
+2 · Dispatch region sum,_add_demand_dynamics_features,demand_pct_rank_{region}_{window},151,151,133,180
+2 · Dispatch region sum,_add_demand_dynamics_features,demand_ramp_{region}_{window},171,159,123,169
+2 · Dispatch region sum,_add_demand_dynamics_features,demand_rmax_{region}_{window},136,160,186,189
+2 · Dispatch region sum,_add_demand_dynamics_features,demand_rmin_{region}_{window},117,141,166,176
+2 · Dispatch region sum,_add_demand_dynamics_features,demand_yoy_change_{region},126,117,121,58
+2 · Dispatch region sum,_add_region_lag_roll_features,avail_gen_{region}_lag_{lag},50,54,48,40
+2 · Dispatch region sum,_add_region_lag_roll_features,avail_gen_{region}_rmean_{window},112,122,127,106
+2 · Dispatch region sum,_add_region_lag_roll_features,avail_gen_{region}_rstd_{window},54,51,35,52
+2 · Dispatch region sum,_add_region_lag_roll_features,demand_forecast_{region}_lag_{lag},62,42,22,21
+2 · Dispatch region sum,_add_region_lag_roll_features,demand_forecast_{region}_rmean_{window},49,39,33,63
+2 · Dispatch region sum,_add_region_lag_roll_features,demand_forecast_{region}_rstd_{window},58,65,46,84
+2 · Dispatch region sum,_add_region_lag_roll_features,demand_{region}_lag_{lag},52,41,27,45
+2 · Dispatch region sum,_add_region_lag_roll_features,demand_{region}_rmean_{window},96,113,112,125
+2 · Dispatch region sum,_add_region_lag_roll_features,demand_{region}_rstd_{window},70,91,60,69
+2 · Dispatch region sum,_add_region_lag_roll_features,dispatch_gen_{region}_lag_{lag},57,57,34,66
+2 · Dispatch region sum,_add_region_lag_roll_features,dispatch_gen_{region}_rmean_{window},83,107,105,128
+2 · Dispatch region sum,_add_region_lag_roll_features,dispatch_gen_{region}_rstd_{window},67,83,54,73
+2 · Dispatch region sum,_add_region_lag_roll_features,interchange_{region}_lag_{lag},44,48,28,35
+2 · Dispatch region sum,_add_region_lag_roll_features,interchange_{region}_rmean_{window},66,76,93,80
+2 · Dispatch region sum,_add_region_lag_roll_features,interchange_{region}_rstd_{window},61,70,30,27
+2 · Dispatch region sum,_add_supply_balance_features,demand_fcst_error_{region},206,210,204,167
+2 · Dispatch region sum,_add_supply_balance_features,import_dependence_{region},220,222,225,223
+2 · Dispatch region sum,_add_supply_balance_features,reserve_headroom_mw_{region},193,199,175,158
+2 · Dispatch region sum,_add_supply_balance_features,reserve_margin_{region},197,184,188,118
+2 · Dispatch region sum,_add_supply_balance_features,thermal_surplus_mw_{region},176,176,167,117
+2 · Dispatch region sum,_add_supply_balance_features,thermal_util_{region},188,185,164,161
+2 · Dispatch region sum,_dispatch_region_sum (retained source columns),avail_gen_{region},65,71,59,26
+2 · Dispatch region sum,_dispatch_region_sum (retained source columns),demand_forecast_{region},108,95,38,67
+2 · Dispatch region sum,_dispatch_region_sum (retained source columns),demand_{region},86,81,79,99
+2 · Dispatch region sum,_dispatch_region_sum (retained source columns),dispatch_gen_{region},75,72,67,72
+2 · Dispatch region sum,_dispatch_region_sum (retained source columns),interchange_{region},93,106,76,28
+3 · Generation fuel,_add_fuel_lag_roll_features,coal_{region}_lag_{lag},76,80,65,82
+3 · Generation fuel,_add_fuel_lag_roll_features,coal_{region}_rmean_{window},106,126,134,157
+3 · Generation fuel,_add_fuel_lag_roll_features,gas_{region}_lag_{lag},98,108,68,95
+3 · Generation fuel,_add_fuel_lag_roll_features,gas_{region}_rmean_{window},133,155,142,141
+3 · Generation fuel,_add_fuel_lag_roll_features,hydro_{region}_lag_{lag},74,75,69,59
+3 · Generation fuel,_add_fuel_lag_roll_features,hydro_{region}_rmean_{window},104,93,99,165
+3 · Generation fuel,_add_fuel_lag_roll_features,solar_{region}_lag_{lag},69,68,86,50
+3 · Generation fuel,_add_fuel_lag_roll_features,solar_{region}_rmean_{window},121,131,124,92
+3 · Generation fuel,_add_fuel_lag_roll_features,wind_{region}_lag_{lag},37,55,47,33
+3 · Generation fuel,_add_fuel_lag_roll_features,wind_{region}_rmean_{window},87,121,118,104
+3 · Generation fuel,_add_fuel_mix_features,battery_net_{region},220,222,225,223
+3 · Generation fuel,_add_fuel_mix_features,coal_share_{region},153,164,149,160
+3 · Generation fuel,_add_fuel_mix_features,gas_share_{region},220,222,225,223
+3 · Generation fuel,_add_fuel_mix_features,hydro_share_{region},175,174,174,199
+3 · Generation fuel,_add_fuel_mix_features,renew_pen_{region},152,153,140,139
+3 · Generation fuel,_add_fuel_mix_features,thermal_gen_{region},196,198,195,198
+3 · Generation fuel,_add_fuel_mix_features,total_gen_{region},190,191,173,101
+3 · Generation fuel,_add_fuel_mix_features,vre_gen_{region},156,162,162,186
+3 · Generation fuel,_add_fuel_mix_features,vre_pen_{region},164,166,160,173
+3 · Generation fuel,_add_national_fuel_features,neighbour_vre_{region},77,88,80,87
+3 · Generation fuel,_add_national_fuel_features,nem_solar_total,145,134,144,146
+3 · Generation fuel,_add_national_fuel_features,nem_vre_pen,149,161,161,151
+3 · Generation fuel,_add_national_fuel_features,nem_wind_total,128,147,122,108
+3 · Generation fuel,_add_thermal_availability_features,coal_chg_{region}_{window},103,100,70,115
+3 · Generation fuel,_add_thermal_availability_features,coal_drop_{region}_{window}_mw,166,165,117,170
+3 · Generation fuel,_add_thermal_availability_features,coal_low_count_{region}_{window},111,137,120,136
+3 · Generation fuel,_add_thermal_availability_features,coal_util_{region},154,167,155,49
+3 · Generation fuel,_add_thermal_availability_features,gas_chg_{region}_{window},124,114,90,137
+3 · Generation fuel,_add_thermal_availability_features,gas_drop_{region}_{window}_mw,173,169,125,91
+3 · Generation fuel,_add_thermal_availability_features,gas_low_count_{region}_{window},82,110,100,103
+3 · Generation fuel,_add_thermal_availability_features,gas_util_{region},165,187,154,76
+3 · Generation fuel,_add_vre_dynamics_features,solar_ramp_{region}_{window},140,105,116,152
+3 · Generation fuel,_add_vre_dynamics_features,solar_rmax_{region}_{window},120,133,138,111
+3 · Generation fuel,_add_vre_dynamics_features,vre_ramp_{region}_{window},125,115,71,113
+3 · Generation fuel,_add_vre_dynamics_features,vre_rmean_{region}_{window},110,129,131,130
+3 · Generation fuel,_add_vre_dynamics_features,wind_mom_{region}_{window},132,148,111,147
+3 · Generation fuel,_add_vre_dynamics_features,wind_rstd_{region}_{window},101,90,109,124
+3 · Generation fuel,_generation_fuel (retained source columns),battery_charge_mw_{region},220,222,225,223
+3 · Generation fuel,_generation_fuel (retained source columns),battery_discharge_mw_{region},211,216,211,209
+3 · Generation fuel,_generation_fuel (retained source columns),biomass_mw_{region},181,190,189,172
+3 · Generation fuel,_generation_fuel (retained source columns),coal_mw_{region},95,97,91,109
+3 · Generation fuel,_generation_fuel (retained source columns),gas_mw_{region},78,87,84,62
+3 · Generation fuel,_generation_fuel (retained source columns),hydro_mw_{region},105,104,82,112
+3 · Generation fuel,_generation_fuel (retained source columns),solar_mw_{region},80,73,81,88
+3 · Generation fuel,_generation_fuel (retained source columns),wind_mw_{region},55,66,52,42
+4 · STTM / DWGM gas,_STTM_DWGM (retained source columns),gas_price_{region},26,27,36,119
+4 · STTM / DWGM gas,_add_gas_dynamics_features,gas_price_{region}_lag_{lag},24,29,89,100
+4 · STTM / DWGM gas,_add_gas_dynamics_features,gas_price_{region}_mom_{window},94,109,128,183
+4 · STTM / DWGM gas,_add_gas_dynamics_features,gas_price_{region}_pct_rank_{window},127,130,130,131
+4 · STTM / DWGM gas,_add_gas_dynamics_features,gas_price_{region}_rmean_{window},30,78,185,195
+4 · STTM / DWGM gas,_add_gas_dynamics_features,gas_price_{region}_rstd_{window},131,59,152,140
+4 · STTM / DWGM gas,_add_gas_level_features,gas_price_nat_avg,81,116,139,196
+4 · STTM / DWGM gas,_add_gas_level_features,gas_price_spread_{region}_vs_nat,114,143,148,145
+4 · STTM / DWGM gas,_add_gas_level_features,gas_price_spread_{region}_vs_{region},45,62,73,39
+5 · Weather,_add_cross_city_weather_features,nat_cdd_mean,199,154,192,206
+5 · Weather,_add_cross_city_weather_features,nat_hdd_mean,201,175,196,207
+5 · Weather,_add_cross_city_weather_features,nat_temp_mean,169,139,156,192
+5 · Weather,_add_weather_history_features,cdd_{city}_rsum_{window},170,181,170,197
+5 · Weather,_add_weather_history_features,hdd_{city}_rsum_{window},186,192,190,177
+5 · Weather,_add_weather_history_features,temp_{city}_lag_{lag},102,98,104,93
+5 · Weather,_add_weather_history_features,temp_{city}_rmax_{window},134,144,176,155
+5 · Weather,_add_weather_history_features,temp_{city}_rmean_{window},155,146,168,166
+5 · Weather,_add_weather_history_features,temp_{city}_rmin_{window},144,127,165,114
+5 · Weather,_add_weather_history_features,windspeed_{city}_rmean_{window},88,118,126,133
+5 · Weather,_add_weather_now_features,cdd_{city},218,219,222,223
+5 · Weather,_add_weather_now_features,hdd_{city},212,212,205,212
+5 · Weather,_weather (retained source columns),cloudcover_{city},60,96,62,79
+5 · Weather,_weather (retained source columns),dew_{city},36,28,43,56
+5 · Weather,_weather (retained source columns),feelslike_{city},141,119,157,185
+5 · Weather,_weather (retained source columns),humidity_{city},31,33,37,46
+5 · Weather,_weather (retained source columns),precip_{city},162,168,163,163
+5 · Weather,_weather (retained source columns),precipprob_{city},220,222,220,221
+5 · Weather,_weather (retained source columns),sealevelpressure_{city},25,24,32,19
+5 · Weather,_weather (retained source columns),solarenergy_{city},202,203,207,205
+5 · Weather,_weather (retained source columns),solarradiation_{city},63,50,85,47
+5 · Weather,_weather (retained source columns),stations_{city},220,222,225,223
+5 · Weather,_weather (retained source columns),temp_{city},59,53,66,77
+5 · Weather,_weather (retained source columns),uvindex_{city},210,209,215,216
+5 · Weather,_weather (retained source columns),visibility_{city},123,145,106,159
+5 · Weather,_weather (retained source columns),winddir_{city},39,67,42,51
+5 · Weather,_weather (retained source columns),windgust_{city},28,36,41,44
+5 · Weather,_weather (retained source columns),windspeed_{city},43,61,39,37
+6.1 · Predispatch price,_add_predispatch_neighbour_price,pd_price_{region}_fmax_{window},71,44,40,94
+6.1 · Predispatch price,_add_predispatch_neighbour_price,pd_price_{region}_fmean_{window},53,40,50,89
+6.1 · Predispatch price,_add_predispatch_price_curve,pd_price_{region}_fh{horizon},220,222,225,223
+6.1 · Predispatch price,_add_predispatch_price_shape,pd_price_{region}_fmax_{window},97,89,88,96
+6.1 · Predispatch price,_add_predispatch_price_shape,pd_price_{region}_fmean_{window},35,15,53,24
+6.1 · Predispatch price,_add_predispatch_price_shape,pd_price_{region}_fslope,138,85,94,149
+6.1 · Predispatch price,_add_predispatch_price_shape,pd_price_{region}_fspikes_{window},129,47,29,208
+6.1 · Predispatch price,_add_predispatch_price_shape,pd_price_{region}_fstd_{window},73,82,74,81
+6.1 · Predispatch price,_nemseer_pull (retained source columns),predispatch_rrp_{region}_h{horizon},1,1,1,1
+6.2 · Predispatch region sum,_add_predispatch_demand_curve,pd_demand_{region}_fh{horizon},220,222,225,223
+6.2 · Predispatch region sum,_add_predispatch_demand_neighbour,pd_demand_{region}_fmax_{window},51,35,51,78
+6.2 · Predispatch region sum,_add_predispatch_demand_neighbour,pd_demand_{region}_fmean_{window},56,63,77,102
+6.2 · Predispatch region sum,_add_predispatch_demand_shape,pd_demand_{region}_fmax_{window},113,125,136,105
+6.2 · Predispatch region sum,_add_predispatch_demand_shape,pd_demand_{region}_fmean_{window},107,112,132,121
+6.2 · Predispatch region sum,_add_predispatch_demand_shape,pd_demand_{region}_frange_{window},72,94,96,98
+6.2 · Predispatch region sum,_add_predispatch_demand_shape,pd_demand_{region}_fslope,139,120,146,174
+6.2 · Predispatch region sum,_nemseer_pull (retained source columns),predispatch_availablegeneration_{region}_h{horizon},10,17,16,15
+6.2 · Predispatch region sum,_nemseer_pull (retained source columns),predispatch_availableload_{region}_h{horizon},16,16,20,23
+6.2 · Predispatch region sum,_nemseer_pull (retained source columns),predispatch_demandforecast_{region}_h{horizon},207,207,206,203
+6.2 · Predispatch region sum,_nemseer_pull (retained source columns),predispatch_netinterchange_{region}_h{horizon},5,7,6,6
+6.2 · Predispatch region sum,_nemseer_pull (retained source columns),predispatch_totaldemand_{region}_h{horizon},12,9,9,12
+6.3 · Predispatch interconnector,_add_interconnector_flow_features,ic_flow_{interconnector}_fh1,79,101,87,107
+6.3 · Predispatch interconnector,_add_interconnector_flow_features,ic_flow_{interconnector}_fmaxabs_{window},27,37,44,25
+6.3 · Predispatch interconnector,_add_interconnector_flow_features,ic_flow_{interconnector}_fmean_{window},29,34,45,22
+6.3 · Predispatch interconnector,_add_region_interconnector_features,ic_region_{region}_absflow_fh1,158,182,151,154
+6.3 · Predispatch interconnector,_add_region_interconnector_features,ic_region_{region}_absflow_fmean_{window},142,163,159,90
+6.3 · Predispatch interconnector,_nemseer_pull (retained source columns),predispatch_meteredmwflow_{interconnector}_h{horizon},6,11,7,5
+6.3 · Predispatch interconnector,_nemseer_pull (retained source columns),predispatch_mwflow_{interconnector}_h{horizon},3,4,3,3
+7 · PDPASA region solution,_add_pdpasa_headroom_features,pdpasa_demand_band_{region}_max_{window},179,180,194,187
+7 · PDPASA region solution,_add_pdpasa_headroom_features,pdpasa_sparecap_{region}_min_{window},150,158,181,175
+7 · PDPASA region solution,_add_pdpasa_headroom_features,pdpasa_surplus_{region}_min_{window},160,152,169,75
+7 · PDPASA region solution,_add_pdpasa_neighbour_features,pdpasa_reserve_margin_{region}_min_{window},32,21,21,86
+7 · PDPASA region solution,_add_pdpasa_reserve_features,pdpasa_reserve_margin_{region}_fh1,172,172,108,178
+7 · PDPASA region solution,_add_pdpasa_reserve_features,pdpasa_reserve_margin_{region}_mean_{window},147,150,179,132
+7 · PDPASA region solution,_add_pdpasa_reserve_features,pdpasa_reserve_margin_{region}_min_full,168,157,200,190
+7 · PDPASA region solution,_add_pdpasa_reserve_features,pdpasa_reserve_margin_{region}_min_{window},163,149,193,191
+7 · PDPASA region solution,_nemseer_pull (retained source columns),pdpasa_aggregatepasaavailability_{region}_h{horizon},20,30,31,41
+7 · PDPASA region solution,_nemseer_pull (retained source columns),pdpasa_demand10_{region}_h{horizon},14,10,10,8
+7 · PDPASA region solution,_nemseer_pull (retained source columns),pdpasa_demand50_{region}_h{horizon},19,20,18,17
+7 · PDPASA region solution,_nemseer_pull (retained source columns),pdpasa_demand90_{region}_h{horizon},15,14,15,10
+7 · PDPASA region solution,_nemseer_pull (retained source columns),pdpasa_maxsparecapacity_{region}_h{horizon},9,5,8,11
+7 · PDPASA region solution,_nemseer_pull (retained source columns),pdpasa_maxsurplusreserve_{region}_h{horizon},18,31,19,20
+7 · PDPASA region solution,_nemseer_pull (retained source columns),pdpasa_reservereq_{region}_h{horizon},220,222,225,223
+7 · PDPASA region solution,_nemseer_pull (retained source columns),pdpasa_surplusreserve_{region}_h{horizon},13,13,12,14
+10 · Cross source,_add_forward_signal_features,xs_{region}_fwd_price_ratio,187,186,150,156
+10 · Cross source,_add_forward_signal_features,xs_{region}_fwd_price_squeeze,182,177,147,193
+10 · Cross source,_add_fuel_cost_features,xs_{region}_gas_marginal_signal,198,194,180,143
+10 · Cross source,_add_fuel_cost_features,xs_{region}_gas_share_of_gen,191,197,187,168
+10 · Cross source,_add_fuel_cost_features,xs_{region}_gasprice_x_gasshare,185,189,171,179
+10 · Cross source,_add_fuel_cost_features,xs_{region}_price_to_gas,194,183,172,171
+10 · Cross source,_add_net_load_features,xs_{region}_net_import_share,192,195,177,134
+10 · Cross source,_add_net_load_features,xs_{region}_residual_demand,189,188,191,129
+10 · Cross source,_add_net_load_features,xs_{region}_residual_demand_ramp_{window},135,111,110,64
+10 · Cross source,_add_net_load_features,xs_{region}_scarcity,177,178,178,138
+10 · Cross source,_add_net_load_features,xs_{region}_thermal_share,159,173,153,153
+10 · Cross source,_add_net_load_features,xs_{region}_vre_penetration,167,171,158,120
+10 · Cross source,_add_weather_load_features,xs_{region}_cdd_x_demand,183,200,197,182
+10 · Cross source,_add_weather_load_features,xs_{region}_cold_high_demand,184,179,182,194
+10 · Cross source,_add_weather_load_features,xs_{region}_hdd_x_demand,195,193,199,200
+10 · Cross source,_add_weather_load_features,xs_{region}_hot_high_demand,180,202,198,148

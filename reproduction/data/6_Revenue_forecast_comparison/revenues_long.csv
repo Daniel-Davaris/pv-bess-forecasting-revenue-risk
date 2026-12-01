@@ -1,0 +1,737 @@
+Asset,Price model,Dispatch mode,Granularity,Revenue component,Period,AUD
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2022 Q1,419214.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2022 Q2,1024518.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2022 Q3,631461.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2022 Q4,493658.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2022 Annual,2568851.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2022 Q1,204959.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2022 Q2,125358.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2022 Q3,172531.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2022 Q4,315345.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2022 Annual,818193.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2022 Q1,13750.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2022 Q2,12021.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2022 Q3,12240.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2022 Q4,13750.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2022 Annual,51761.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2022 Q1,610423.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2022 Q2,1137855.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2022 Q3,791752.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2022 Q4,795253.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2022 Annual,3335283.0
+Alpha,ML,Flexible,30-minute,Energy,2022 Q1,405645.0
+Alpha,ML,Flexible,30-minute,Energy,2022 Q2,917465.0
+Alpha,ML,Flexible,30-minute,Energy,2022 Q3,604509.0
+Alpha,ML,Flexible,30-minute,Energy,2022 Q4,473682.0
+Alpha,ML,Flexible,30-minute,Energy,2022 Annual,2401301.0
+Alpha,ML,Flexible,30-minute,LGC,2022 Q1,205102.0
+Alpha,ML,Flexible,30-minute,LGC,2022 Q2,125575.0
+Alpha,ML,Flexible,30-minute,LGC,2022 Q3,173259.0
+Alpha,ML,Flexible,30-minute,LGC,2022 Q4,317359.0
+Alpha,ML,Flexible,30-minute,LGC,2022 Annual,821295.0
+Alpha,ML,Flexible,30-minute,DUOS,2022 Q1,13750.0
+Alpha,ML,Flexible,30-minute,DUOS,2022 Q2,10759.0
+Alpha,ML,Flexible,30-minute,DUOS,2022 Q3,11127.0
+Alpha,ML,Flexible,30-minute,DUOS,2022 Q4,13750.0
+Alpha,ML,Flexible,30-minute,DUOS,2022 Annual,49386.0
+Alpha,ML,Flexible,30-minute,Net,2022 Q1,596997.0
+Alpha,ML,Flexible,30-minute,Net,2022 Q2,1032281.0
+Alpha,ML,Flexible,30-minute,Net,2022 Q3,766641.0
+Alpha,ML,Flexible,30-minute,Net,2022 Q4,777291.0
+Alpha,ML,Flexible,30-minute,Net,2022 Annual,3173210.0
+Alpha,Moving average,Flexible,30-minute,Energy,2022 Q1,404081.0
+Alpha,Moving average,Flexible,30-minute,Energy,2022 Q2,954331.0
+Alpha,Moving average,Flexible,30-minute,Energy,2022 Q3,610931.0
+Alpha,Moving average,Flexible,30-minute,Energy,2022 Q4,467789.0
+Alpha,Moving average,Flexible,30-minute,Energy,2022 Annual,2437132.0
+Alpha,Moving average,Flexible,30-minute,LGC,2022 Q1,204947.0
+Alpha,Moving average,Flexible,30-minute,LGC,2022 Q2,125457.0
+Alpha,Moving average,Flexible,30-minute,LGC,2022 Q3,173406.0
+Alpha,Moving average,Flexible,30-minute,LGC,2022 Q4,325297.0
+Alpha,Moving average,Flexible,30-minute,LGC,2022 Annual,829107.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2022 Q1,13517.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2022 Q2,10435.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2022 Q3,10855.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2022 Q4,13750.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2022 Annual,48557.0
+Alpha,Moving average,Flexible,30-minute,Net,2022 Q1,595511.0
+Alpha,Moving average,Flexible,30-minute,Net,2022 Q2,1069353.0
+Alpha,Moving average,Flexible,30-minute,Net,2022 Q3,773482.0
+Alpha,Moving average,Flexible,30-minute,Net,2022 Q4,779336.0
+Alpha,Moving average,Flexible,30-minute,Net,2022 Annual,3217682.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2022 Q1,391693.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2022 Q2,809756.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2022 Q3,553004.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2022 Q4,444263.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2022 Annual,2198716.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2022 Q1,204843.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2022 Q2,125551.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2022 Q3,172636.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2022 Q4,321288.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2022 Annual,824318.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2022 Q1,13519.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2022 Q2,12071.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2022 Q3,12741.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2022 Q4,13750.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2022 Annual,52081.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2022 Q1,583017.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2022 Q2,923236.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2022 Q3,712899.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2022 Q4,751801.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2022 Annual,2970953.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2022 Q1,30424063.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2022 Q2,93008986.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2022 Q3,68687588.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2022 Q4,45655412.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2022 Annual,237776049.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2022 Q1,5290527.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2022 Q2,3671626.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2022 Q3,3917293.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2022 Q4,4933275.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2022 Annual,17812721.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2022 Q1,547445.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2022 Q2,903543.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2022 Q3,740899.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2022 Q4,582741.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2022 Annual,2774628.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2022 Q1,35167145.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2022 Q2,95777069.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2022 Q3,71863982.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2022 Q4,50005946.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2022 Annual,252814142.0
+Bravo,ML,Flexible,30-minute,Energy,2022 Q1,28213317.0
+Bravo,ML,Flexible,30-minute,Energy,2022 Q2,80977075.0
+Bravo,ML,Flexible,30-minute,Energy,2022 Q3,63536659.0
+Bravo,ML,Flexible,30-minute,Energy,2022 Q4,41205003.0
+Bravo,ML,Flexible,30-minute,Energy,2022 Annual,213932054.0
+Bravo,ML,Flexible,30-minute,LGC,2022 Q1,5219750.0
+Bravo,ML,Flexible,30-minute,LGC,2022 Q2,3695602.0
+Bravo,ML,Flexible,30-minute,LGC,2022 Q3,4066521.0
+Bravo,ML,Flexible,30-minute,LGC,2022 Q4,5248349.0
+Bravo,ML,Flexible,30-minute,LGC,2022 Annual,18230222.0
+Bravo,ML,Flexible,30-minute,DUOS,2022 Q1,151360.0
+Bravo,ML,Flexible,30-minute,DUOS,2022 Q2,575103.0
+Bravo,ML,Flexible,30-minute,DUOS,2022 Q3,414243.0
+Bravo,ML,Flexible,30-minute,DUOS,2022 Q4,326038.0
+Bravo,ML,Flexible,30-minute,DUOS,2022 Annual,1466744.0
+Bravo,ML,Flexible,30-minute,Net,2022 Q1,33281707.0
+Bravo,ML,Flexible,30-minute,Net,2022 Q2,84097574.0
+Bravo,ML,Flexible,30-minute,Net,2022 Q3,67188937.0
+Bravo,ML,Flexible,30-minute,Net,2022 Q4,46127314.0
+Bravo,ML,Flexible,30-minute,Net,2022 Annual,230695532.0
+Bravo,Moving average,Flexible,30-minute,Energy,2022 Q1,28408796.0
+Bravo,Moving average,Flexible,30-minute,Energy,2022 Q2,86401018.0
+Bravo,Moving average,Flexible,30-minute,Energy,2022 Q3,63883855.0
+Bravo,Moving average,Flexible,30-minute,Energy,2022 Q4,40621745.0
+Bravo,Moving average,Flexible,30-minute,Energy,2022 Annual,219315414.0
+Bravo,Moving average,Flexible,30-minute,LGC,2022 Q1,5297748.0
+Bravo,Moving average,Flexible,30-minute,LGC,2022 Q2,3698733.0
+Bravo,Moving average,Flexible,30-minute,LGC,2022 Q3,4162715.0
+Bravo,Moving average,Flexible,30-minute,LGC,2022 Q4,5572092.0
+Bravo,Moving average,Flexible,30-minute,LGC,2022 Annual,18731288.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2022 Q1,175097.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2022 Q2,287865.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2022 Q3,428076.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2022 Q4,199679.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2022 Annual,1090717.0
+Bravo,Moving average,Flexible,30-minute,Net,2022 Q1,33531447.0
+Bravo,Moving average,Flexible,30-minute,Net,2022 Q2,89811886.0
+Bravo,Moving average,Flexible,30-minute,Net,2022 Q3,67618494.0
+Bravo,Moving average,Flexible,30-minute,Net,2022 Q4,45994158.0
+Bravo,Moving average,Flexible,30-minute,Net,2022 Annual,236955985.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2022 Q1,28073106.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2022 Q2,77011190.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2022 Q3,58112944.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2022 Q4,36928906.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2022 Annual,200126146.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2022 Q1,5356546.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2022 Q2,3671942.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2022 Q3,3863561.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2022 Q4,5074991.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2022 Annual,17967040.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2022 Q1,529206.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2022 Q2,910525.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2022 Q3,883886.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2022 Q4,1043006.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2022 Annual,3366623.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2022 Q1,32900446.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2022 Q2,79772607.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2022 Q3,61092619.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2022 Q4,40960891.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2022 Annual,214726563.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2023 Q1,504985.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2023 Q2,513377.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2023 Q3,289235.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2023 Q4,334527.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2023 Annual,1642124.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2023 Q1,219026.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2023 Q2,134698.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2023 Q3,150617.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2023 Q4,217126.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2023 Annual,721467.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2023 Q1,13750.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2023 Q2,10862.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2023 Q3,9037.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2023 Q4,10837.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2023 Annual,44486.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2023 Q1,710261.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2023 Q2,637213.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2023 Q3,430815.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2023 Q4,540816.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2023 Annual,2319105.0
+Alpha,ML,Flexible,30-minute,Energy,2023 Q1,478274.0
+Alpha,ML,Flexible,30-minute,Energy,2023 Q2,465260.0
+Alpha,ML,Flexible,30-minute,Energy,2023 Q3,284139.0
+Alpha,ML,Flexible,30-minute,Energy,2023 Q4,306025.0
+Alpha,ML,Flexible,30-minute,Energy,2023 Annual,1533698.0
+Alpha,ML,Flexible,30-minute,LGC,2023 Q1,221379.0
+Alpha,ML,Flexible,30-minute,LGC,2023 Q2,138535.0
+Alpha,ML,Flexible,30-minute,LGC,2023 Q3,137576.0
+Alpha,ML,Flexible,30-minute,LGC,2023 Q4,206777.0
+Alpha,ML,Flexible,30-minute,LGC,2023 Annual,704267.0
+Alpha,ML,Flexible,30-minute,DUOS,2023 Q1,13344.0
+Alpha,ML,Flexible,30-minute,DUOS,2023 Q2,7140.0
+Alpha,ML,Flexible,30-minute,DUOS,2023 Q3,8245.0
+Alpha,ML,Flexible,30-minute,DUOS,2023 Q4,10399.0
+Alpha,ML,Flexible,30-minute,DUOS,2023 Annual,39128.0
+Alpha,ML,Flexible,30-minute,Net,2023 Q1,686309.0
+Alpha,ML,Flexible,30-minute,Net,2023 Q2,596655.0
+Alpha,ML,Flexible,30-minute,Net,2023 Q3,413470.0
+Alpha,ML,Flexible,30-minute,Net,2023 Q4,502403.0
+Alpha,ML,Flexible,30-minute,Net,2023 Annual,2198837.0
+Alpha,Moving average,Flexible,30-minute,Energy,2023 Q1,484135.0
+Alpha,Moving average,Flexible,30-minute,Energy,2023 Q2,497954.0
+Alpha,Moving average,Flexible,30-minute,Energy,2023 Q3,267403.0
+Alpha,Moving average,Flexible,30-minute,Energy,2023 Q4,288073.0
+Alpha,Moving average,Flexible,30-minute,Energy,2023 Annual,1537565.0
+Alpha,Moving average,Flexible,30-minute,LGC,2023 Q1,222877.0
+Alpha,Moving average,Flexible,30-minute,LGC,2023 Q2,138617.0
+Alpha,Moving average,Flexible,30-minute,LGC,2023 Q3,134554.0
+Alpha,Moving average,Flexible,30-minute,LGC,2023 Q4,201216.0
+Alpha,Moving average,Flexible,30-minute,LGC,2023 Annual,697264.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2023 Q1,13180.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2023 Q2,7147.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2023 Q3,4645.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2023 Q4,8903.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2023 Annual,33875.0
+Alpha,Moving average,Flexible,30-minute,Net,2023 Q1,693832.0
+Alpha,Moving average,Flexible,30-minute,Net,2023 Q2,629424.0
+Alpha,Moving average,Flexible,30-minute,Net,2023 Q3,397312.0
+Alpha,Moving average,Flexible,30-minute,Net,2023 Q4,480386.0
+Alpha,Moving average,Flexible,30-minute,Net,2023 Annual,2200954.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2023 Q1,432517.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2023 Q2,431561.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2023 Q3,232653.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2023 Q4,291989.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2023 Annual,1388720.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2023 Q1,219822.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2023 Q2,134465.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2023 Q3,155611.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2023 Q4,230422.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2023 Annual,740320.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2023 Q1,13750.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2023 Q2,9093.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2023 Q3,9243.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2023 Q4,13750.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2023 Annual,45836.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2023 Q1,638589.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2023 Q2,556933.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2023 Q3,379021.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2023 Q4,508661.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2023 Annual,2083204.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2023 Q1,40967903.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2023 Q2,51772909.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2023 Q3,33688978.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2023 Q4,32768720.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2023 Annual,159198510.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2023 Q1,5116676.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2023 Q2,3477057.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2023 Q3,3402097.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2023 Q4,4556553.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2023 Annual,16552383.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2023 Q1,595921.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2023 Q2,31148.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2023 Q3,0.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2023 Q4,734777.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2023 Annual,1361846.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2023 Q1,45488658.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2023 Q2,55218818.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2023 Q3,37091075.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2023 Q4,36590496.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2023 Annual,174389047.0
+Bravo,ML,Flexible,30-minute,Energy,2023 Q1,38240961.0
+Bravo,ML,Flexible,30-minute,Energy,2023 Q2,50258309.0
+Bravo,ML,Flexible,30-minute,Energy,2023 Q3,32353550.0
+Bravo,ML,Flexible,30-minute,Energy,2023 Q4,28614639.0
+Bravo,ML,Flexible,30-minute,Energy,2023 Annual,149467459.0
+Bravo,ML,Flexible,30-minute,LGC,2023 Q1,4980592.0
+Bravo,ML,Flexible,30-minute,LGC,2023 Q2,3559588.0
+Bravo,ML,Flexible,30-minute,LGC,2023 Q3,3097343.0
+Bravo,ML,Flexible,30-minute,LGC,2023 Q4,4261508.0
+Bravo,ML,Flexible,30-minute,LGC,2023 Annual,15899031.0
+Bravo,ML,Flexible,30-minute,DUOS,2023 Q1,203082.0
+Bravo,ML,Flexible,30-minute,DUOS,2023 Q2,8612.0
+Bravo,ML,Flexible,30-minute,DUOS,2023 Q3,0.0
+Bravo,ML,Flexible,30-minute,DUOS,2023 Q4,138150.0
+Bravo,ML,Flexible,30-minute,DUOS,2023 Annual,349844.0
+Bravo,ML,Flexible,30-minute,Net,2023 Q1,43018471.0
+Bravo,ML,Flexible,30-minute,Net,2023 Q2,53809285.0
+Bravo,ML,Flexible,30-minute,Net,2023 Q3,35450893.0
+Bravo,ML,Flexible,30-minute,Net,2023 Q4,32737997.0
+Bravo,ML,Flexible,30-minute,Net,2023 Annual,165016646.0
+Bravo,Moving average,Flexible,30-minute,Energy,2023 Q1,37776672.0
+Bravo,Moving average,Flexible,30-minute,Energy,2023 Q2,49562600.0
+Bravo,Moving average,Flexible,30-minute,Energy,2023 Q3,31122714.0
+Bravo,Moving average,Flexible,30-minute,Energy,2023 Q4,25709561.0
+Bravo,Moving average,Flexible,30-minute,Energy,2023 Annual,144171547.0
+Bravo,Moving average,Flexible,30-minute,LGC,2023 Q1,5266819.0
+Bravo,Moving average,Flexible,30-minute,LGC,2023 Q2,3697228.0
+Bravo,Moving average,Flexible,30-minute,LGC,2023 Q3,4096529.0
+Bravo,Moving average,Flexible,30-minute,LGC,2023 Q4,5118869.0
+Bravo,Moving average,Flexible,30-minute,LGC,2023 Annual,18179445.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2023 Q1,137004.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2023 Q2,7743.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2023 Q3,0.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2023 Q4,139815.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2023 Annual,284562.0
+Bravo,Moving average,Flexible,30-minute,Net,2023 Q1,42906487.0
+Bravo,Moving average,Flexible,30-minute,Net,2023 Q2,53252085.0
+Bravo,Moving average,Flexible,30-minute,Net,2023 Q3,35219243.0
+Bravo,Moving average,Flexible,30-minute,Net,2023 Q4,30688615.0
+Bravo,Moving average,Flexible,30-minute,Net,2023 Annual,162066430.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2023 Q1,34611102.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2023 Q2,46567530.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2023 Q3,28673392.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2023 Q4,24232784.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2023 Annual,134084808.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2023 Q1,5153426.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2023 Q2,3489108.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2023 Q3,3434300.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2023 Q4,4560054.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2023 Annual,16636888.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2023 Q1,745535.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2023 Q2,333194.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2023 Q3,116134.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2023 Q4,767121.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2023 Annual,1961984.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2023 Q1,39018993.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2023 Q2,49723444.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2023 Q3,31991558.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2023 Q4,28025717.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2023 Annual,148759712.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2024 Q1,509220.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2024 Q2,687265.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2024 Q3,566971.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2024 Q4,945023.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2024 Annual,2708479.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2024 Q1,210541.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2024 Q2,118903.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2024 Q3,109793.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2024 Q4,144828.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2024 Annual,584065.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2024 Q1,13545.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2024 Q2,8411.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2024 Q3,10346.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2024 Q4,13750.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2024 Annual,46052.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2024 Q1,706216.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2024 Q2,797757.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2024 Q3,666418.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2024 Q4,1076101.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2024 Annual,3246492.0
+Alpha,ML,Flexible,30-minute,Energy,2024 Q1,455533.0
+Alpha,ML,Flexible,30-minute,Energy,2024 Q2,578893.0
+Alpha,ML,Flexible,30-minute,Energy,2024 Q3,470034.0
+Alpha,ML,Flexible,30-minute,Energy,2024 Q4,873129.0
+Alpha,ML,Flexible,30-minute,Energy,2024 Annual,2377589.0
+Alpha,ML,Flexible,30-minute,LGC,2024 Q1,210795.0
+Alpha,ML,Flexible,30-minute,LGC,2024 Q2,118803.0
+Alpha,ML,Flexible,30-minute,LGC,2024 Q3,102496.0
+Alpha,ML,Flexible,30-minute,LGC,2024 Q4,136598.0
+Alpha,ML,Flexible,30-minute,LGC,2024 Annual,568692.0
+Alpha,ML,Flexible,30-minute,DUOS,2024 Q1,13180.0
+Alpha,ML,Flexible,30-minute,DUOS,2024 Q2,7111.0
+Alpha,ML,Flexible,30-minute,DUOS,2024 Q3,7607.0
+Alpha,ML,Flexible,30-minute,DUOS,2024 Q4,11303.0
+Alpha,ML,Flexible,30-minute,DUOS,2024 Annual,39201.0
+Alpha,ML,Flexible,30-minute,Net,2024 Q1,653148.0
+Alpha,ML,Flexible,30-minute,Net,2024 Q2,690585.0
+Alpha,ML,Flexible,30-minute,Net,2024 Q3,564923.0
+Alpha,ML,Flexible,30-minute,Net,2024 Q4,998424.0
+Alpha,ML,Flexible,30-minute,Net,2024 Annual,2907080.0
+Alpha,Moving average,Flexible,30-minute,Energy,2024 Q1,424407.0
+Alpha,Moving average,Flexible,30-minute,Energy,2024 Q2,630798.0
+Alpha,Moving average,Flexible,30-minute,Energy,2024 Q3,453298.0
+Alpha,Moving average,Flexible,30-minute,Energy,2024 Q4,729220.0
+Alpha,Moving average,Flexible,30-minute,Energy,2024 Annual,2237723.0
+Alpha,Moving average,Flexible,30-minute,LGC,2024 Q1,209633.0
+Alpha,Moving average,Flexible,30-minute,LGC,2024 Q2,104591.0
+Alpha,Moving average,Flexible,30-minute,LGC,2024 Q3,113149.0
+Alpha,Moving average,Flexible,30-minute,LGC,2024 Q4,134089.0
+Alpha,Moving average,Flexible,30-minute,LGC,2024 Annual,561462.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2024 Q1,13180.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2024 Q2,3839.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2024 Q3,5067.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2024 Q4,4801.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2024 Annual,26887.0
+Alpha,Moving average,Flexible,30-minute,Net,2024 Q1,620860.0
+Alpha,Moving average,Flexible,30-minute,Net,2024 Q2,731550.0
+Alpha,Moving average,Flexible,30-minute,Net,2024 Q3,561380.0
+Alpha,Moving average,Flexible,30-minute,Net,2024 Q4,858508.0
+Alpha,Moving average,Flexible,30-minute,Net,2024 Annual,2772298.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2024 Q1,406562.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2024 Q2,355358.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2024 Q3,333339.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2024 Q4,772293.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2024 Annual,1867552.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2024 Q1,210118.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2024 Q2,119749.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2024 Q3,109789.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2024 Q4,148789.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2024 Annual,588445.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2024 Q1,13412.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2024 Q2,9107.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2024 Q3,11433.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2024 Q4,13750.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2024 Annual,47702.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2024 Q1,603268.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2024 Q2,466000.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2024 Q3,431695.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2024 Q4,907332.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2024 Annual,2408295.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2024 Q1,42797565.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2024 Q2,83708857.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2024 Q3,58966399.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2024 Q4,84581787.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2024 Annual,270054608.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2024 Q1,5053318.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2024 Q2,3547468.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2024 Q3,3051363.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2024 Q4,4524971.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2024 Annual,16177120.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2024 Q1,332479.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2024 Q2,506692.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2024 Q3,77053.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2024 Q4,816237.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2024 Annual,1732461.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2024 Q1,47518404.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2024 Q2,86749633.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2024 Q3,61940709.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2024 Q4,88290521.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2024 Annual,284499267.0
+Bravo,ML,Flexible,30-minute,Energy,2024 Q1,39045045.0
+Bravo,ML,Flexible,30-minute,Energy,2024 Q2,72735775.0
+Bravo,ML,Flexible,30-minute,Energy,2024 Q3,54445661.0
+Bravo,ML,Flexible,30-minute,Energy,2024 Q4,79508012.0
+Bravo,ML,Flexible,30-minute,Energy,2024 Annual,245734493.0
+Bravo,ML,Flexible,30-minute,LGC,2024 Q1,5058314.0
+Bravo,ML,Flexible,30-minute,LGC,2024 Q2,3594904.0
+Bravo,ML,Flexible,30-minute,LGC,2024 Q3,2987136.0
+Bravo,ML,Flexible,30-minute,LGC,2024 Q4,4468162.0
+Bravo,ML,Flexible,30-minute,LGC,2024 Annual,16108516.0
+Bravo,ML,Flexible,30-minute,DUOS,2024 Q1,236438.0
+Bravo,ML,Flexible,30-minute,DUOS,2024 Q2,13653.0
+Bravo,ML,Flexible,30-minute,DUOS,2024 Q3,0.0
+Bravo,ML,Flexible,30-minute,DUOS,2024 Q4,734777.0
+Bravo,ML,Flexible,30-minute,DUOS,2024 Annual,984868.0
+Bravo,ML,Flexible,30-minute,Net,2024 Q1,43866921.0
+Bravo,ML,Flexible,30-minute,Net,2024 Q2,76317026.0
+Bravo,ML,Flexible,30-minute,Net,2024 Q3,57432797.0
+Bravo,ML,Flexible,30-minute,Net,2024 Q4,83241397.0
+Bravo,ML,Flexible,30-minute,Net,2024 Annual,260858141.0
+Bravo,Moving average,Flexible,30-minute,Energy,2024 Q1,35588694.0
+Bravo,Moving average,Flexible,30-minute,Energy,2024 Q2,73302278.0
+Bravo,Moving average,Flexible,30-minute,Energy,2024 Q3,52915337.0
+Bravo,Moving average,Flexible,30-minute,Energy,2024 Q4,67448232.0
+Bravo,Moving average,Flexible,30-minute,Energy,2024 Annual,229254541.0
+Bravo,Moving average,Flexible,30-minute,LGC,2024 Q1,5157841.0
+Bravo,Moving average,Flexible,30-minute,LGC,2024 Q2,3695907.0
+Bravo,Moving average,Flexible,30-minute,LGC,2024 Q3,3602113.0
+Bravo,Moving average,Flexible,30-minute,LGC,2024 Q4,5294886.0
+Bravo,Moving average,Flexible,30-minute,LGC,2024 Annual,17750747.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2024 Q1,0.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2024 Q2,0.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2024 Q3,42964.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2024 Q4,367388.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2024 Annual,410352.0
+Bravo,Moving average,Flexible,30-minute,Net,2024 Q1,40746535.0
+Bravo,Moving average,Flexible,30-minute,Net,2024 Q2,76998185.0
+Bravo,Moving average,Flexible,30-minute,Net,2024 Q3,56474486.0
+Bravo,Moving average,Flexible,30-minute,Net,2024 Q4,72375730.0
+Bravo,Moving average,Flexible,30-minute,Net,2024 Annual,246594936.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2024 Q1,32836563.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2024 Q2,66152833.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2024 Q3,45893359.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2024 Q4,66938750.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2024 Annual,211821505.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2024 Q1,5125480.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2024 Q2,3499757.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2024 Q3,3071835.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2024 Q4,4627843.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2024 Annual,16324915.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2024 Q1,870882.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2024 Q2,513020.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2024 Q3,306825.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2024 Q4,832045.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2024 Annual,2522772.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2024 Q1,37091161.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2024 Q2,69139570.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2024 Q3,48658369.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2024 Q4,70734548.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2024 Annual,225623648.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2025 Q1,423932.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2025 Q2,690161.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2025 Q3,227689.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2025 Q4,367865.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2025 Annual,1709647.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2025 Q1,105464.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2025 Q2,36848.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2025 Q3,24274.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2025 Q4,24557.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2025 Annual,191143.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2025 Q1,12864.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2025 Q2,4522.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2025 Q3,4366.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2025 Q4,13750.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2025 Annual,35502.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2025 Q1,516532.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2025 Q2,722487.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2025 Q3,247597.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2025 Q4,378672.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2025 Annual,1865288.0
+Alpha,ML,Flexible,30-minute,Energy,2025 Q1,370680.0
+Alpha,ML,Flexible,30-minute,Energy,2025 Q2,584237.0
+Alpha,ML,Flexible,30-minute,Energy,2025 Q3,223883.0
+Alpha,ML,Flexible,30-minute,Energy,2025 Q4,308101.0
+Alpha,ML,Flexible,30-minute,Energy,2025 Annual,1486901.0
+Alpha,ML,Flexible,30-minute,LGC,2025 Q1,103591.0
+Alpha,ML,Flexible,30-minute,LGC,2025 Q2,37915.0
+Alpha,ML,Flexible,30-minute,LGC,2025 Q3,24598.0
+Alpha,ML,Flexible,30-minute,LGC,2025 Q4,28444.0
+Alpha,ML,Flexible,30-minute,LGC,2025 Annual,194548.0
+Alpha,ML,Flexible,30-minute,DUOS,2025 Q1,9469.0
+Alpha,ML,Flexible,30-minute,DUOS,2025 Q2,3821.0
+Alpha,ML,Flexible,30-minute,DUOS,2025 Q3,3571.0
+Alpha,ML,Flexible,30-minute,DUOS,2025 Q4,12340.0
+Alpha,ML,Flexible,30-minute,DUOS,2025 Annual,29201.0
+Alpha,ML,Flexible,30-minute,Net,2025 Q1,464802.0
+Alpha,ML,Flexible,30-minute,Net,2025 Q2,618331.0
+Alpha,ML,Flexible,30-minute,Net,2025 Q3,244910.0
+Alpha,ML,Flexible,30-minute,Net,2025 Q4,324205.0
+Alpha,ML,Flexible,30-minute,Net,2025 Annual,1652248.0
+Alpha,Moving average,Flexible,30-minute,Energy,2025 Q1,319192.0
+Alpha,Moving average,Flexible,30-minute,Energy,2025 Q2,572331.0
+Alpha,Moving average,Flexible,30-minute,Energy,2025 Q3,219617.0
+Alpha,Moving average,Flexible,30-minute,Energy,2025 Q4,229582.0
+Alpha,Moving average,Flexible,30-minute,Energy,2025 Annual,1340722.0
+Alpha,Moving average,Flexible,30-minute,LGC,2025 Q1,104218.0
+Alpha,Moving average,Flexible,30-minute,LGC,2025 Q2,38644.0
+Alpha,Moving average,Flexible,30-minute,LGC,2025 Q3,29228.0
+Alpha,Moving average,Flexible,30-minute,LGC,2025 Q4,29229.0
+Alpha,Moving average,Flexible,30-minute,LGC,2025 Annual,201319.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2025 Q1,9166.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2025 Q2,0.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2025 Q3,1461.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2025 Q4,4583.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2025 Annual,15210.0
+Alpha,Moving average,Flexible,30-minute,Net,2025 Q1,414244.0
+Alpha,Moving average,Flexible,30-minute,Net,2025 Q2,610975.0
+Alpha,Moving average,Flexible,30-minute,Net,2025 Q3,247384.0
+Alpha,Moving average,Flexible,30-minute,Net,2025 Q4,254228.0
+Alpha,Moving average,Flexible,30-minute,Net,2025 Annual,1526831.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2025 Q1,320662.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2025 Q2,411585.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2025 Q3,179315.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2025 Q4,209149.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2025 Annual,1120711.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2025 Q1,108981.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2025 Q2,35889.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2025 Q3,26194.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2025 Q4,24308.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2025 Annual,195372.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2025 Q1,13075.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2025 Q2,4272.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2025 Q3,5617.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2025 Q4,13750.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2025 Annual,36714.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2025 Q1,416568.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2025 Q2,443202.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2025 Q3,199892.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2025 Q4,219707.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2025 Annual,1279369.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2025 Q1,41357864.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2025 Q2,80418284.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2025 Q3,30655702.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2025 Q4,36099322.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2025 Annual,188531172.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2025 Q1,4217130.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2025 Q2,3162078.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2025 Q3,3435128.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2025 Q4,4608713.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2025 Annual,15423049.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2025 Q1,734777.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2025 Q2,0.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2025 Q3,3870.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2025 Q4,1033467.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2025 Annual,1772114.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2025 Q1,44840217.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2025 Q2,83580362.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2025 Q3,34086960.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2025 Q4,39674568.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2025 Annual,202182107.0
+Bravo,ML,Flexible,30-minute,Energy,2025 Q1,36114908.0
+Bravo,ML,Flexible,30-minute,Energy,2025 Q2,74125785.0
+Bravo,ML,Flexible,30-minute,Energy,2025 Q3,29947954.0
+Bravo,ML,Flexible,30-minute,Energy,2025 Q4,28001874.0
+Bravo,ML,Flexible,30-minute,Energy,2025 Annual,168190521.0
+Bravo,ML,Flexible,30-minute,LGC,2025 Q1,4183330.0
+Bravo,ML,Flexible,30-minute,LGC,2025 Q2,3155963.0
+Bravo,ML,Flexible,30-minute,LGC,2025 Q3,3257674.0
+Bravo,ML,Flexible,30-minute,LGC,2025 Q4,4575007.0
+Bravo,ML,Flexible,30-minute,LGC,2025 Annual,15171974.0
+Bravo,ML,Flexible,30-minute,DUOS,2025 Q1,145776.0
+Bravo,ML,Flexible,30-minute,DUOS,2025 Q2,0.0
+Bravo,ML,Flexible,30-minute,DUOS,2025 Q3,0.0
+Bravo,ML,Flexible,30-minute,DUOS,2025 Q4,569025.0
+Bravo,ML,Flexible,30-minute,DUOS,2025 Annual,714801.0
+Bravo,ML,Flexible,30-minute,Net,2025 Q1,40152462.0
+Bravo,ML,Flexible,30-minute,Net,2025 Q2,77281748.0
+Bravo,ML,Flexible,30-minute,Net,2025 Q3,33205628.0
+Bravo,ML,Flexible,30-minute,Net,2025 Q4,32007856.0
+Bravo,ML,Flexible,30-minute,Net,2025 Annual,182647694.0
+Bravo,Moving average,Flexible,30-minute,Energy,2025 Q1,33781322.0
+Bravo,Moving average,Flexible,30-minute,Energy,2025 Q2,75497731.0
+Bravo,Moving average,Flexible,30-minute,Energy,2025 Q3,30074714.0
+Bravo,Moving average,Flexible,30-minute,Energy,2025 Q4,23152937.0
+Bravo,Moving average,Flexible,30-minute,Energy,2025 Annual,162506704.0
+Bravo,Moving average,Flexible,30-minute,LGC,2025 Q1,5008714.0
+Bravo,Moving average,Flexible,30-minute,LGC,2025 Q2,3695591.0
+Bravo,Moving average,Flexible,30-minute,LGC,2025 Q3,4112806.0
+Bravo,Moving average,Flexible,30-minute,LGC,2025 Q4,5216743.0
+Bravo,Moving average,Flexible,30-minute,LGC,2025 Annual,18033854.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2025 Q1,162275.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2025 Q2,0.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2025 Q3,0.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2025 Q4,367388.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2025 Annual,529663.0
+Bravo,Moving average,Flexible,30-minute,Net,2025 Q1,38627761.0
+Bravo,Moving average,Flexible,30-minute,Net,2025 Q2,79193322.0
+Bravo,Moving average,Flexible,30-minute,Net,2025 Q3,34187520.0
+Bravo,Moving average,Flexible,30-minute,Net,2025 Q4,28002292.0
+Bravo,Moving average,Flexible,30-minute,Net,2025 Annual,180010895.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2025 Q1,32888936.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2025 Q2,53558162.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2025 Q3,25610319.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2025 Q4,23233861.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2025 Annual,135291278.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2025 Q1,4261645.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2025 Q2,3105346.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2025 Q3,3464029.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2025 Q4,4594022.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2025 Annual,15425042.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2025 Q1,734777.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2025 Q2,0.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2025 Q3,1212.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2025 Q4,1102165.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2025 Annual,1838154.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2025 Q1,36415804.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2025 Q2,56663508.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2025 Q3,29073136.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2025 Q4,26725718.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2025 Annual,148878166.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2026 Q1,324520.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2026 Q2,156487.0
+Alpha,Perfect foresight,Flexible,30-minute,Energy,2026 H1 total,481007.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2026 Q1,16276.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2026 Q2,6318.0
+Alpha,Perfect foresight,Flexible,30-minute,LGC,2026 H1 total,22594.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2026 Q1,8164.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2026 Q2,5556.0
+Alpha,Perfect foresight,Flexible,30-minute,DUOS,2026 H1 total,13720.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2026 Q1,332632.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2026 Q2,157249.0
+Alpha,Perfect foresight,Flexible,30-minute,Net,2026 H1 total,489881.0
+Alpha,ML,Flexible,30-minute,Energy,2026 Q1,294742.0
+Alpha,ML,Flexible,30-minute,Energy,2026 Q2,141479.0
+Alpha,ML,Flexible,30-minute,Energy,2026 H1 total,436221.0
+Alpha,ML,Flexible,30-minute,LGC,2026 Q1,18100.0
+Alpha,ML,Flexible,30-minute,LGC,2026 Q2,6150.0
+Alpha,ML,Flexible,30-minute,LGC,2026 H1 total,24250.0
+Alpha,ML,Flexible,30-minute,DUOS,2026 Q1,13006.0
+Alpha,ML,Flexible,30-minute,DUOS,2026 Q2,3380.0
+Alpha,ML,Flexible,30-minute,DUOS,2026 H1 total,16386.0
+Alpha,ML,Flexible,30-minute,Net,2026 Q1,299836.0
+Alpha,ML,Flexible,30-minute,Net,2026 Q2,144249.0
+Alpha,ML,Flexible,30-minute,Net,2026 H1 total,444085.0
+Alpha,Moving average,Flexible,30-minute,Energy,2026 Q1,226180.0
+Alpha,Moving average,Flexible,30-minute,Energy,2026 Q2,147218.0
+Alpha,Moving average,Flexible,30-minute,Energy,2026 H1 total,373398.0
+Alpha,Moving average,Flexible,30-minute,LGC,2026 Q1,15657.0
+Alpha,Moving average,Flexible,30-minute,LGC,2026 Q2,6534.0
+Alpha,Moving average,Flexible,30-minute,LGC,2026 H1 total,22191.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2026 Q1,4583.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2026 Q2,0.0
+Alpha,Moving average,Flexible,30-minute,DUOS,2026 H1 total,4583.0
+Alpha,Moving average,Flexible,30-minute,Net,2026 Q1,237254.0
+Alpha,Moving average,Flexible,30-minute,Net,2026 Q2,153752.0
+Alpha,Moving average,Flexible,30-minute,Net,2026 H1 total,391006.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2026 Q1,273685.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2026 Q2,137316.0
+Alpha,Previous-day naive,Flexible,30-minute,Energy,2026 H1 total,411001.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2026 Q1,16375.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2026 Q2,6279.0
+Alpha,Previous-day naive,Flexible,30-minute,LGC,2026 H1 total,22654.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2026 Q1,8428.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2026 Q2,6125.0
+Alpha,Previous-day naive,Flexible,30-minute,DUOS,2026 H1 total,14553.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2026 Q1,281632.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2026 Q2,137470.0
+Alpha,Previous-day naive,Flexible,30-minute,Net,2026 H1 total,419102.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2026 Q1,29677392.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2026 Q2,18860983.0
+Bravo,Perfect foresight,Flexible,30-minute,Energy,2026 H1 total,48538375.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2026 Q1,5031254.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2026 Q2,3561197.0
+Bravo,Perfect foresight,Flexible,30-minute,LGC,2026 H1 total,8592451.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2026 Q1,419805.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2026 Q2,147188.0
+Bravo,Perfect foresight,Flexible,30-minute,DUOS,2026 H1 total,566993.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2026 Q1,34288841.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2026 Q2,22274992.0
+Bravo,Perfect foresight,Flexible,30-minute,Net,2026 H1 total,56563833.0
+Bravo,ML,Flexible,30-minute,Energy,2026 Q1,28099087.0
+Bravo,ML,Flexible,30-minute,Energy,2026 Q2,17430934.0
+Bravo,ML,Flexible,30-minute,Energy,2026 H1 total,45530021.0
+Bravo,ML,Flexible,30-minute,LGC,2026 Q1,5029356.0
+Bravo,ML,Flexible,30-minute,LGC,2026 Q2,3528763.0
+Bravo,ML,Flexible,30-minute,LGC,2026 H1 total,8558119.0
+Bravo,ML,Flexible,30-minute,DUOS,2026 Q1,778172.0
+Bravo,ML,Flexible,30-minute,DUOS,2026 Q2,0.0
+Bravo,ML,Flexible,30-minute,DUOS,2026 H1 total,778172.0
+Bravo,ML,Flexible,30-minute,Net,2026 Q1,32350271.0
+Bravo,ML,Flexible,30-minute,Net,2026 Q2,20959697.0
+Bravo,ML,Flexible,30-minute,Net,2026 H1 total,53309968.0
+Bravo,Moving average,Flexible,30-minute,Energy,2026 Q1,22953044.0
+Bravo,Moving average,Flexible,30-minute,Energy,2026 Q2,18119960.0
+Bravo,Moving average,Flexible,30-minute,Energy,2026 H1 total,41073004.0
+Bravo,Moving average,Flexible,30-minute,LGC,2026 Q1,5188163.0
+Bravo,Moving average,Flexible,30-minute,LGC,2026 Q2,3696198.0
+Bravo,Moving average,Flexible,30-minute,LGC,2026 H1 total,8884361.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2026 Q1,367388.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2026 Q2,0.0
+Bravo,Moving average,Flexible,30-minute,DUOS,2026 H1 total,367388.0
+Bravo,Moving average,Flexible,30-minute,Net,2026 Q1,27773819.0
+Bravo,Moving average,Flexible,30-minute,Net,2026 Q2,21816158.0
+Bravo,Moving average,Flexible,30-minute,Net,2026 H1 total,49589977.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2026 Q1,25741524.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2026 Q2,16634693.0
+Bravo,Previous-day naive,Flexible,30-minute,Energy,2026 H1 total,42376217.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2026 Q1,5041658.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2026 Q2,3585612.0
+Bravo,Previous-day naive,Flexible,30-minute,LGC,2026 H1 total,8627270.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2026 Q1,469095.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2026 Q2,210080.0
+Bravo,Previous-day naive,Flexible,30-minute,DUOS,2026 H1 total,679175.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2026 Q1,30314087.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2026 Q2,20010225.0
+Bravo,Previous-day naive,Flexible,30-minute,Net,2026 H1 total,50324312.0

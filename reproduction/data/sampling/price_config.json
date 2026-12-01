@@ -1,0 +1,36 @@
+{
+  "timeseries_path": "Inputs/A1_historical_price.csv",
+  "timeseries_date_format": "%d/%m/%Y %H:%M",
+  "curve_columns": [
+    "nsw_price"
+  ],
+  "first_visual_curve_columns": [
+    "nsw_price"
+  ],
+  "focused_column": "nsw_price",
+  "granularity_minutes": 5,
+  "output_start": "2027-01-01 00:00",
+  "output_end": "2056-12-31 23:55",
+  "n_samples": 1000,
+  "random_seed": 42,
+  "visual_title": "A1M historical_price_LT_predicted_resampled_nsw",
+  "visual_value_label": "price",
+  "card_level": "year",
+  "hours_per_block": 1,
+  "hour_order": "chronological",
+  "hour_position": "pinned",
+  "hour_source_day": "shared",
+  "day_order": "shuffled",
+  "day_draw": "with_replacement",
+  "month_position": "pinned",
+  "month_source_year": "independent",
+  "trend_alignment": "flat",
+  "weekday_identity": "off",
+  "count_integrity": "target",
+  "curve_switch_level": "path",
+  "curve_weights": "equal",
+  "aggregation_level": "interval",
+  "chart_period": "week",
+  "secondary_aggregation_level": "interval",
+  "secondary_chart_period": "day"
+}

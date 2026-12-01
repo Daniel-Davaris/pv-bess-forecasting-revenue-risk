@@ -1,0 +1,26 @@
+{
+  "source": "alpha_hourly_contract_price_risk_annual_inputs.npz plus verified dispatch cache",
+  "selected_scenarios": [
+    27,
+    42,
+    55,
+    73,
+    30,
+    46,
+    10,
+    57,
+    2,
+    65
+  ],
+  "selection": "10 smallest original annual merchant net-energy revenues.",
+  "weak_year_market_price": 49.9802187907175,
+  "weak_year_capture_price": 94.40846512925721,
+  "fixed_contract_price": 66.30383615014267,
+  "weak_year_export_price_difference": -28.104628979114537,
+  "annual_P10_change": -8960.05845739902,
+  "market_price_definition": "Arithmetic average across all 1pm and 1:30pm intervals in the selected 10 years.",
+  "capture_price_definition": "Total spot export receipts divided by settlement-adjusted exported MWh across those intervals.",
+  "contract_price_definition": "Arithmetic pooled hourly mean over all 100 runs, same as previous contract calculations.",
+  "limitations": "The selected weak-year average price gap illustrates mechanism; it does not by itself determine the P10 ranking. That ranking is separately verified across all 24 contracts and all 100 annual outcomes.",
+  "dispatch": "Unchanged forecast-based dispatch and import costs."
+}

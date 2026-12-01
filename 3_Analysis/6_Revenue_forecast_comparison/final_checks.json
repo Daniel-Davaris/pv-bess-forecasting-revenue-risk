@@ -1,0 +1,40 @@
+{
+  "cases": 40,
+  "lp_solves": 630528,
+  "revenue_rows": 32,
+  "period_columns": 23,
+  "forecast_and_physical_inputs_unchanged": true,
+  "only_runtime_change": "lgc_eligibility_basis",
+  "common_lgc_executed_flows_reconciled": true,
+  "annual_totals_verified": true,
+  "annual_reset_verified": true,
+  "cold_recoveries": 10,
+  "unrecovered_solver_failures": 0,
+  "quarterly_charts": {
+    "figures": 2,
+    "subplot_layout": [
+      4,
+      1
+    ],
+    "figure_inches": [
+      10,
+      16
+    ],
+    "chart_type": "percentage line",
+    "quarters_per_subplot": 18,
+    "line_style": "solid",
+    "percentage_csv_matches": true,
+    "duos_undefined_points_displayed_as_zero": 6,
+    "duos_chart_zero_fill_is_display_only": true
+  },
+  "exports_sha256": {
+    "revenues_aud.csv": "69752f2ffa8a8e176b54ec4139f00eeccca9e7a019f9ff048144d97d9e785923",
+    "revenues_percent_of_perfect.csv": "1e11c61f5661838e59e8d40faa3a3fe8684fca6bbc3f1dfc7426827517cb2052",
+    "revenue_comparison.xlsx": "8e7620a23bff530b5fce9bb8765a6f5e24e48332bcb12340a5867ddcada899b4",
+    "report.html": "4f5ab8408cf7904aa4bc008f700f260e8dca2dab0e1a283bb00215ebde8425b7",
+    "revenue_comparison.ipynb": "0090638f82098d6b4d7d475de5d2138073ba3e5afa141b756cf158e6a56603bd",
+    "alpha_revenue_components_by_quarter.png": "8d9c6ef5112e3ab0c821128c3abfb926d05580f788a158004c886b1f9c272c5e",
+    "bravo_revenue_components_by_quarter.png": "e968c437dcd0e6fa2dec37fabea60d3f597373f5ec096c8f401fceb4d41bff13",
+    "lgc_methodology.json": "5ab6d77f4f7160a1a181a02ccc0f2e688b076a9ec966bc49e65df6e421351af7"
+  }
+}

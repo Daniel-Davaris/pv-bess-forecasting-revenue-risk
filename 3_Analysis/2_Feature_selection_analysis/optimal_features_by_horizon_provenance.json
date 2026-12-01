@@ -1,0 +1,42 @@
+{
+  "generated_at_utc": "2026-10-15T00:59:39.596228+00:00",
+  "method": "Equal mean of target selection-mask counts across three runs; masks verified against current base-model manifests.",
+  "runs": [
+    {
+      "run_id": "NSW_20190101-20260701_8fc45d706a79",
+      "inputs_sha256": {
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_8fc45d706a79/model/4_combine_models/component_manifest.joblib": "5ac4c94a4848f54acb79add91f4a2f764d1f942a17492b7f538571df900cb323",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_8fc45d706a79/run.json": "9a281de5cd2509dc9b9dc801b85766f715a84edc27f8251933f8289625045055",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_8fc45d706a79/selection/reports/optimal_feature_counts.csv": "b4c0297efc84c7d56bb62acbe1773f4c304bc47603729092231258c9c390c9ce",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_8fc45d706a79/selection/FEATURES_OPTIMAL_AMOUNT_normal.parquet": "a07b58cb89eee87fc466f7a4a6935c9226c84cb1a4fc0a9d754aeb2f75bf619b",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_8fc45d706a79/selection/FEATURES_OPTIMAL_AMOUNT_arcsinh.parquet": "2806be514718bc50a065f18a05fc4bcb2e3db6b0b497186e5b04ef2a70f3d956",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_8fc45d706a79/selection/FEATURES_OPTIMAL_AMOUNT_spikes.parquet": "aa9ad36de6cc15351c52206366a5575e0877ca6c382991ff0ab4a05160248aae",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_8fc45d706a79/selection/FEATURES_OPTIMAL_AMOUNT_dips.parquet": "62dc1573b0b8771ee6ac180a7043b60749aa1318528458120b1eb916aa73aabe"
+      }
+    },
+    {
+      "run_id": "NSW_20190101-20260701_dad9030248e2",
+      "inputs_sha256": {
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_dad9030248e2/model/4_combine_models/component_manifest.joblib": "1fed98e43ba2944ee5fe3b664f9fe9298c2689e61b7da43ff3fb4ff63ca717f5",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_dad9030248e2/run.json": "7e06d83b8b0c0d5993cff4523706d75ae2966c018fa76d9a77f3b148ae36a537",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_dad9030248e2/selection/reports/optimal_feature_counts.csv": "6ee186a86bb5a72ee02359f15d31b9905d4a4c89eda965d86653575c75390220",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_dad9030248e2/selection/FEATURES_OPTIMAL_AMOUNT_normal.parquet": "9e99ede4c0f367c13b2bf5e8f45840623d76dd9906f640fc2521826656e35e3a",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_dad9030248e2/selection/FEATURES_OPTIMAL_AMOUNT_arcsinh.parquet": "61c615960d8dfd82484ab2bb03b54c2a743eb3287bc69021fc2755ea6f1662e3",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_dad9030248e2/selection/FEATURES_OPTIMAL_AMOUNT_spikes.parquet": "3f4fe86362f238ad32a9cf6d2d1770e170b1cfaa5634ef3c59de415d376e2edf",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_dad9030248e2/selection/FEATURES_OPTIMAL_AMOUNT_dips.parquet": "edccbb1d3bd7b19957c934f97ccc7982d83601f46a0085e8a34a51d046d4a2ad"
+      }
+    },
+    {
+      "run_id": "NSW_20190101-20260701_bbf05f310d25",
+      "inputs_sha256": {
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_bbf05f310d25/model/4_combine_models/component_manifest.joblib": "b8897a309e4c917409036d868b578df913c31ae87151e160546835490f1cf9be",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_bbf05f310d25/run.json": "8ce80a3e70696d332f9c5369cca4ad26fe4fdea5df6672672b066dac482943d7",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_bbf05f310d25/selection/reports/optimal_feature_counts.csv": "cb9f2296e3d8675d6cf293cb1b27076b6c74e40961a95c2c396aa59d5f4712ef",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_bbf05f310d25/selection/FEATURES_OPTIMAL_AMOUNT_normal.parquet": "2aeca294449314547d7bae6b706fd6fffefd7c23cb191831ac9b662c2f7b5812",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_bbf05f310d25/selection/FEATURES_OPTIMAL_AMOUNT_arcsinh.parquet": "4a1a098d64847d08408461ff76cfd71d02e5636174bb5649ec3467bb851f4b9f",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_bbf05f310d25/selection/FEATURES_OPTIMAL_AMOUNT_spikes.parquet": "3981390fc52089b17a5a5737b877ac8251506996aee701ed976671306782e267",
+        "1_ST_price_prediction/runs/NSW_20190101-20260701_bbf05f310d25/selection/FEATURES_OPTIMAL_AMOUNT_dips.parquet": "5403603e91290d5797af286b7acf829295819a403fe4c37674cf718216b903bb"
+      }
+    }
+  ]
+}

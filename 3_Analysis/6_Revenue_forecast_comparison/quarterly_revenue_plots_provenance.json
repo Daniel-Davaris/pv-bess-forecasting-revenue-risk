@@ -1,0 +1,28 @@
+{
+  "source": "revenues_long.csv",
+  "source_sha256": "ad6f53494f759fdc83099c21eec61739a3012cd8c41d075514ce8c0254c66ed8",
+  "period_start": "2022Q1",
+  "period_end": "2026Q2",
+  "quarters_per_subplot": 18,
+  "subplots_per_figure": 4,
+  "series_per_subplot": 4,
+  "figure_inches": [
+    10,
+    16
+  ],
+  "subplot_layout": [
+    4,
+    1
+  ],
+  "chart_type": "percentage line",
+  "line_style": "solid",
+  "reference_percent": 100,
+  "dpi": 300,
+  "metric": "Quarterly component / same-quarter perfect foresight component \u00d7 100; undefined DUOS percentages displayed as 0%; annual summaries excluded.",
+  "duos_undefined_points_displayed_as_zero": 6,
+  "raw_percentage_csv_zero_denominators": "Remain undefined; zero filling applies only to the DUOS chart series.",
+  "outputs": {
+    "alpha_revenue_components_by_quarter.png": "8d9c6ef5112e3ab0c821128c3abfb926d05580f788a158004c886b1f9c272c5e",
+    "bravo_revenue_components_by_quarter.png": "e968c437dcd0e6fa2dec37fabea60d3f597373f5ec096c8f401fceb4d41bff13"
+  }
+}

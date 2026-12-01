@@ -1,0 +1,34 @@
+{
+  "model_version": "Monthly spike-aware residual stacker; frozen base models",
+  "experiment_directory": "3_Analysis/5_Spike_dip_stacker_review/spike_stacker_experiment",
+  "forecast_minutes": 30,
+  "dispatch_minutes": 30,
+  "replan_minutes": 30,
+  "planning_hours": 48,
+  "economic_blend_weight": 0,
+  "source_forecasts": [
+    {
+      "path": "/home/ec2-user/energy-toolkit/3_Analysis/5_Spike_dip_stacker_review/spike_stacker_experiment/NSW_20190101-20260701_8fc45d706a79/predictions.parquet",
+      "sha256": "851afc03a829e3eaceb0049803e87823e6607ab667c2ded15abbe56b60376342"
+    },
+    {
+      "path": "/home/ec2-user/energy-toolkit/3_Analysis/5_Spike_dip_stacker_review/spike_stacker_experiment/NSW_20190101-20260701_dad9030248e2/predictions.parquet",
+      "sha256": "87fd112f4ba5ee5679163e03b4831e874ab56c8cc225aafac2f70445a60cfe5a"
+    },
+    {
+      "path": "/home/ec2-user/energy-toolkit/3_Analysis/5_Spike_dip_stacker_review/spike_stacker_experiment/NSW_20190101-20260701_bbf05f310d25/predictions.parquet",
+      "sha256": "e8f7ba6f6395818a1c29c0d539e8e060f2f62a2320ab4a22c98f0a9ca44f7681"
+    }
+  ],
+  "optimizer_forecast_directory": "/home/ec2-user/energy-toolkit/2_Optimizer/forecast_defaults/NSW_monthly_stacker_30min",
+  "exports_sha256": {
+    "A2_future_price_ST_predicted_NSW-20220101_20260630-ml.csv": "a284173da0ce560031c0ee28402c8c78e1f56fb45d745fc3d7dab8306d18b40b",
+    "A2_future_price_ST_predicted_NSW-20220101_20260630-naive.csv": "a195dce3c15258732083e34101ce4f0679d03c7e8b172fa62bbcb3cf45dd9cd0",
+    "A2_future_price_ST_predicted_NSW-20220101_20260630-operating_protocol.csv": "72516520ecd19b31b4d3c7269cea6d10cf22048f067e251d0e92521b00dbfc41"
+  },
+  "period_start": "2022-01-01",
+  "period_end_exclusive": "2026-07-01",
+  "five_minute_comparison_preserved": "/home/ec2-user/energy-toolkit/3_Analysis/11_Current_five_minute_outputs",
+  "archive": "/home/ec2-user/energy-toolkit/3_Analysis/_archive/before_restore_30min_default_20261015",
+  "restoration": "Prior chart signal restored by user request; no retraining or optimization rerun."
+}

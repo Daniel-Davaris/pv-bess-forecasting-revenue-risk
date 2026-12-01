@@ -1,0 +1,160 @@
+{
+  "settings": {
+    "dispatch_policy": "Flexible",
+    "planning_horizon_hours": 48.0,
+    "replan_interval_minutes": 30,
+    "commitment_time": "12:30",
+    "delivery_start_time": "04:00",
+    "forecast_run_directory": "",
+    "forecast_method": "ml",
+    "report_start": "2026-01-01T00:00:00",
+    "cycle_window_hours": 48,
+    "grid_import_penalty": 1.0,
+    "project_poi_export_limit_mwh_per_interval": 200.0,
+    "project_poi_import_limit_mwh_per_interval": 200.0,
+    "demand_charge_off_peak": 3432.1063442967443,
+    "demand_charge_shoulder": 10295.563478384056,
+    "demand_charge_peak": 11497.084031827737,
+    "export_charge_sun_soaker": 918.47094656813,
+    "optimize_with_duos": true,
+    "tlf_pv_injection": 0.9753,
+    "tlf_bess_injection": 0.9753,
+    "tlf_bess_withdrawal": 0.9772,
+    "price_escalation_factor": 1.058825,
+    "lgc_eligibility_basis": "Renewable generation (storage-adjusted)",
+    "start_soc": 0.0,
+    "cycles_per_day": 1.0,
+    "operation_granularity_in_minutes": 30,
+    "optimization_avoid_edge_effect_total_hours": 24.0,
+    "number_of_intervals_per_window": 96,
+    "curtailment_penalty": 0.0,
+    "trade_signal_penalty": 1.0,
+    "execution_mode": "parallel",
+    "display_window_scheduler_visual": false,
+    "prediction_signal_transform": 1,
+    "predicted_price_type": 1,
+    "optimisation_directive": 2,
+    "run_multiple_optimisations": false,
+    "optimization_combined_series_subset": "1",
+    "solver_time_limit_seconds": 300,
+    "use_persistent_lp": true,
+    "execute_locked_schedule_directly": true
+  },
+  "items": [
+    [
+      "Scenario 1",
+      "Scenario 1",
+      0
+    ]
+  ],
+  "tables": {
+    "dataset": {
+      "columns": [
+        {
+          "name": "Date",
+          "file": "dataset-0.npy"
+        },
+        {
+          "name": "LGC",
+          "file": "dataset-1.npy"
+        },
+        {
+          "name": "Import_charge",
+          "file": "dataset-2.npy"
+        },
+        {
+          "name": "ToU_label",
+          "file": "dataset-3.npy",
+          "categories": [
+            "Off-peak",
+            "Peak",
+            "Shoulder",
+            "Sun Soaker"
+          ],
+          "ordered": false
+        },
+        {
+          "name": "bess_deg",
+          "file": "dataset-4.npy"
+        },
+        {
+          "name": "hte_from_pv",
+          "file": "dataset-5.npy"
+        },
+        {
+          "name": "hte_from_grid",
+          "file": "dataset-6.npy"
+        },
+        {
+          "name": "hte2grid",
+          "file": "dataset-7.npy"
+        },
+        {
+          "name": "pv_bess_grid",
+          "file": "dataset-8.npy"
+        },
+        {
+          "name": "grid_bess_grid",
+          "file": "dataset-9.npy"
+        }
+      ],
+      "index_names": null
+    },
+    "generation": {
+      "columns": [
+        {
+          "name": "Date",
+          "file": "generation-0.npy"
+        },
+        {
+          "name": "Scenario 1",
+          "file": "generation-1.npy"
+        }
+      ],
+      "index_names": null
+    },
+    "bess_sizes": {
+      "columns": [
+        {
+          "name": "BESS_Duration_h",
+          "file": "bess_sizes-0.npy"
+        },
+        {
+          "name": "BESS_Power_MW",
+          "file": "bess_sizes-1.npy"
+        },
+        {
+          "name": "BESS_MWh",
+          "file": "bess_sizes-2.npy"
+        },
+        {
+          "name": "BESS_usable_fraction",
+          "file": "bess_sizes-3.npy"
+        },
+        {
+          "name": "project_poi_export_limit_MW",
+          "file": "bess_sizes-4.npy"
+        },
+        {
+          "name": "project_poi_import_limit_MW",
+          "file": "bess_sizes-5.npy"
+        },
+        {
+          "name": "BESS_MWh_per_interval",
+          "file": "bess_sizes-6.npy"
+        },
+        {
+          "name": "project_poi_export_limit_MWh_per_interval",
+          "file": "bess_sizes-7.npy"
+        },
+        {
+          "name": "project_poi_import_limit_MWh_per_interval",
+          "file": "bess_sizes-8.npy"
+        }
+      ],
+      "index_names": null
+    }
+  },
+  "asset_alias": "Bravo",
+  "source_case": "Bravo_ml_2026"
+}

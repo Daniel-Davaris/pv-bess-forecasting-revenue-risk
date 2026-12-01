@@ -1,0 +1,9 @@
+{
+  "source": "Same 100 original annual runs; verified settlement-adjusted export volumes.",
+  "overlay": "For each half-hour slot, average across all pooled days of actual exported MWh multiplied by the fixed arithmetic mean market price for its hour.",
+  "volume": "Settlement-adjusted exported MWh; same original dispatch.",
+  "price": "One pooled arithmetic mean market price for each hour, shared by its two half-hour slots.",
+  "aggregation": "Mean receipt per half-hour, not annual total and not median.",
+  "comparison": "Overlay is gross contract export receipts. Merchant bands and purple mean are net energy revenue including imports. Overlay does not subtract import costs.",
+  "display_limit": "Upper y-axis limit $2000; no prices or observations are capped."
+}

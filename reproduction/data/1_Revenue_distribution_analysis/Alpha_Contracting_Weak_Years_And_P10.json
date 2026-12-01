@@ -1,0 +1,9 @@
+{
+  "source": "alpha_hourly_contract_price_risk_annual_inputs.npz",
+  "heatmap": "R_i(contract h) - R_i(merchant), all 100 years, sorted by unchanged merchant annual revenue.",
+  "contract": "One hour at a time; actual exports times hourly arithmetic mean market price; import costs and original dispatch unchanged.",
+  "p10": "Linear empirical quantile over 100 annual totals, recomputed and re-ranked separately for each contracted hour.",
+  "highlight": "15 weakest original merchant years, highlighting the neighbourhood of the annual P10 boundary. This group alone does not determine contracted P10.",
+  "colors": "White zero, red negative, green positive; saturated beyond +/- $50000. Actual values retained in CSV and all calculations.",
+  "reference_P10": 1320206.72052
+}

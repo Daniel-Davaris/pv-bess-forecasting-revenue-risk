@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.2
+pyarrow>=14
+matplotlib>=3.8
+scipy>=1.11
+PuLP==3.3.0
+highspy>=1.11,<2
+psutil>=5.9
+threadpoolctl>=3.1
+tqdm>=4.65
+ipython>=8

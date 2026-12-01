@@ -1,0 +1,30 @@
+{
+  "backup": "/home/ec2-user/epf-backups/naive-previous-day-20261014T040921Z",
+  "unit_tests_passed": 7,
+  "runs": [
+    {
+      "run_id": "NSW_20190101-20260701_8fc45d706a79",
+      "origins": 78721,
+      "new_first_day_matches_old_latest_day": true,
+      "second_day_unchanged": true,
+      "non_naive_metrics_identical": true,
+      "optimizer_export_copies_identical": true
+    },
+    {
+      "run_id": "NSW_20190101-20260701_dad9030248e2",
+      "origins": 43681,
+      "new_first_day_matches_old_latest_day": true,
+      "second_day_unchanged": true,
+      "non_naive_metrics_identical": true,
+      "optimizer_export_copies_identical": true
+    },
+    {
+      "run_id": "NSW_20190101-20260701_bbf05f310d25",
+      "origins": 8593,
+      "new_first_day_matches_old_latest_day": true,
+      "second_day_unchanged": true,
+      "non_naive_metrics_identical": true,
+      "optimizer_export_copies_identical": true
+    }
+  ]
+}

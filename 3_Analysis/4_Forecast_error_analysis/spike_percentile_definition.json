@@ -1,0 +1,31 @@
+{
+  "window_days": 365,
+  "window_closed": "left",
+  "minimum_history_observations": 16644,
+  "reference_start": "2019-07-01T00:00:00",
+  "reference_end_exclusive": "2021-07-01T00:00:00",
+  "reference_observations": 35088,
+  "reference_run": "NSW_20190101-20260701_8fc45d706a79",
+  "reference_mapping": "Linear inverse sample quantile; frozen before all test periods",
+  "quantiles": {
+    "low": 0.963045178489139,
+    "medium": 0.9956968741930339,
+    "high": 0.996942518521353
+  },
+  "reference_prices": {
+    "low": 150,
+    "medium": 300,
+    "high": 500
+  },
+  "fitted_reference_prices": {
+    "low": 149.99999999999952,
+    "medium": 299.9999999999977,
+    "high": 499.9999999999608
+  },
+  "observation_definition": "Complete six 5-minute observations, sampled at half-hour ends",
+  "threshold_applied": "Same origin-specific threshold to actual and all predictions at all 58 leads",
+  "source": "/home/ec2-user/energy-toolkit/1_ST_price_prediction/EPF/1_Dataset/Processed_data/1_dispatch_price.parquet",
+  "source_sha256": "b179ae7c011e49f039607558a2d91e8007ccaaf01bdcff76e2549b2362146494",
+  "models_retrained": false,
+  "averaging": "Pool confusion counts within forecast-issue quarter"
+}

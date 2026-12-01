@@ -1,0 +1,13 @@
+{
+  "prepared_inputs_refreshed": [
+    {
+      "path": "2_Optimizer/optimizer/1_Dataset/2_Processed_data/configurations/Alpha_config_f6c1cde07a30/A2_future_price_ST_predicted_NSW-20220101_20260629-naive.csv",
+      "rows": 3363840
+    },
+    {
+      "path": "2_Optimizer/optimizer/1_Dataset/2_Processed_data/configurations/Bravo_config_15e38ad33847/A2_future_price_ST_predicted_NSW-20220101_20260629-naive.csv",
+      "rows": 3363840
+    }
+  ],
+  "optimization_results_rerun": false
+}

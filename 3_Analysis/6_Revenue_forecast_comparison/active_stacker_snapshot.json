@@ -1,0 +1,6 @@
+{
+  "experiment_directory": "3_Analysis/5_Spike_dip_stacker_review/spike_stacker_experiment",
+  "model_version": "Monthly spike-aware residual stacker; frozen base models",
+  "scope": "All 96 forecast horizons, three runs; original standalone event calibrations retained",
+  "selection": "Historical fit/tune/selection with 48-hour purges; three trailing-percentile spike F1 levels and MAE/dip guards"
+}

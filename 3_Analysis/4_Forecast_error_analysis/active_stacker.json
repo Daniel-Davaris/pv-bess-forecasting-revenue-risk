@@ -1,0 +1,21 @@
+{
+  "experiment_directory": "3_Analysis/5_Spike_dip_stacker_review/spike_stacker_experiment",
+  "model_version": "Monthly spike-aware residual stacker; frozen base models",
+  "scope": "All 96 forecast horizons, three runs; original standalone event calibrations retained",
+  "selection": "Historical fit/tune/selection with 48-hour purges; three trailing-percentile spike F1 levels and MAE/dip guards",
+  "frozen_saved_forecasts": {
+    "NSW_20190101-20260701_8fc45d706a79": {
+      "monthly_predictions_sha256": "7c87d39f4445622d95a602cd00c63f3550849d407a53d7623595ca114231745e",
+      "ensemble_code_sha256": "97f7871da2774e5d1b1307c455e41bb01a05fde0709ae9f90374e10825239724"
+    },
+    "NSW_20190101-20260701_dad9030248e2": {
+      "monthly_predictions_sha256": "aefb85297f655897a141618bf1f6e7051ef118b9e69ad241354c73a2a2d5d265",
+      "ensemble_code_sha256": "97f7871da2774e5d1b1307c455e41bb01a05fde0709ae9f90374e10825239724"
+    },
+    "NSW_20190101-20260701_bbf05f310d25": {
+      "monthly_predictions_sha256": "c6c57fa002239cefb0a1917f50f63db754923eea07b81af692f7e51cbc21b036",
+      "ensemble_code_sha256": "97f7871da2774e5d1b1307c455e41bb01a05fde0709ae9f90374e10825239724"
+    }
+  },
+  "frozen_saved_forecast_policy": "Explicitly restored saved signal. Verify sealed predictions, current data and component artifacts; retain the recorded training-code identity when later training code differs. No retraining is performed."
+}

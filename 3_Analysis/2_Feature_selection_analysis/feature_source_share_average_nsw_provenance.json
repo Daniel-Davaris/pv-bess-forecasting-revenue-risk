@@ -1,0 +1,201 @@
+{
+  "generated_at_utc": "2026-10-15T00:59:45.258587+00:00",
+  "method": "Equal mean of per-run top-100 non-duplicate gain shares, in percent. Dips uses two valid runs; other targets use three. Undefined included inputs propagate.",
+  "average_run_ids": {
+    "normal": [
+      "NSW_20190101-20260701_8fc45d706a79",
+      "NSW_20190101-20260701_dad9030248e2",
+      "NSW_20190101-20260701_bbf05f310d25"
+    ],
+    "arcsinh": [
+      "NSW_20190101-20260701_8fc45d706a79",
+      "NSW_20190101-20260701_dad9030248e2",
+      "NSW_20190101-20260701_bbf05f310d25"
+    ],
+    "spikes": [
+      "NSW_20190101-20260701_8fc45d706a79",
+      "NSW_20190101-20260701_dad9030248e2",
+      "NSW_20190101-20260701_bbf05f310d25"
+    ],
+    "dips": [
+      "NSW_20190101-20260701_dad9030248e2",
+      "NSW_20190101-20260701_bbf05f310d25"
+    ]
+  },
+  "top_n": 100,
+  "source_colors": {
+    "1 \u00b7 Dispatch price": "#1f77b4",
+    "2 \u00b7 Dispatch region sum": "#aec7e8",
+    "3 \u00b7 Generation fuel": "#ff7f0e",
+    "4 \u00b7 STTM / DWGM gas": "#ffbb78",
+    "5 \u00b7 Weather": "#2ca02c",
+    "6.1 \u00b7 Predispatch price": "#98df8a",
+    "6.2 \u00b7 Predispatch region sum": "#d62728",
+    "6.3 \u00b7 Predispatch interconnector": "#ff9896",
+    "7 \u00b7 PDPASA region solution": "#9467bd",
+    "8.1 \u00b7 Bid stack": "#c5b0d5",
+    "8.2 \u00b7 Bid prices": "#8c564b",
+    "10 \u00b7 Cross source": "#c49c94"
+  },
+  "runs": [
+    {
+      "run_id": "NSW_20190101-20260701_8fc45d706a79",
+      "configuration": {
+        "TARGET_REGION": "nsw",
+        "PIPELINE_START_DATE": "2019-01-01T00:00:00",
+        "PIPELINE_END_DATE": "2026-07-01T00:00:00",
+        "FEATURE_SELECTION_START_DATE": "2019-01-01T00:00:00",
+        "FEATURE_SELECTION_END_DATE": "2019-07-01T00:00:00",
+        "TRAIN_START": "2019-07-01T00:00:00",
+        "TRAIN_END": "2021-07-01T00:00:00",
+        "VALID_START": "2021-07-01T00:00:00",
+        "TEST_START": "2022-01-01T00:00:00",
+        "HORIZON_LENGTH_IN_HOURS": 48,
+        "HORIZON_GRANULARITY_IN_MINUTES": 30,
+        "FEATURE_GRANULARITY_IN_MINUTES": 5,
+        "FEATURE_SELECTION_SUBSAMPLE_AMOUNT": 30000,
+        "FEATURES_UNIQUE_RANKED_LIMIT": 100000000,
+        "PRICE_TRANSFORM_SCALE": 100.0,
+        "SPIKE_THRESHOLD": 150.0,
+        "DIP_THRESHOLD": 0.0,
+        "SOURCE_LOOKBACK_DAYS": 400
+      },
+      "source_schema_sha256": {
+        "10_cross_source.parquet": "7bb5bcf41e18525a35380dd6b505325c17dcef91809c9364d9473965546b1155",
+        "1_dispatch_price.parquet": "190f36fba0c83ebe90567a6b358931aec200ebb5b9a1ae2f2e1a64135119e046",
+        "2_dispatch_region_sum.parquet": "f84206f10fea258c0bc0707270ed68f5e550726f66b90860d335045a73c54d4d",
+        "3_generation_fuel.parquet": "a834c8207c1d5a381774dec784e897d3067c832ddfa574673e3b8aaf51cb6a96",
+        "4_STTM_DWGM.parquet": "f06c9143fcfddcccc1e72d44616ba9546170f3d9e0347db0ee0609a0691c1ce0",
+        "5_weather.parquet": "71887be1f9211d822745a4553f615e8b67db2f8bd7b54e8fce2fa7359944730f",
+        "6_1_predispatch_price.parquet": "3b99e9603329753daea68f92f6cfcedda2761a8a9657ec95bb3a35e1aa51b36a",
+        "6_2_predispatch_region_sum.parquet": "3879878767b98098f619dbb3a0659ff31586b68af20bf3e7dd8f2addde4cdbc8",
+        "6_3_predispatch_interconnector.parquet": "66ee88143099faf1b07efed2e31ce48dff041f7039f62bb8287737237ebbfa12",
+        "7_pdpasa_region_solution.parquet": "d5fdbdf4b6b225c54a9c848aa5cb22ae89304fe6f16156d620dfed24b31d5b8a"
+      },
+      "ranking_inputs": {
+        "normal": {
+          "ranks_sha256": "a399ca7e080f704caa5faddae52cebd3115d60d3896b92c255154704bd5df562",
+          "gains_sha256": "259f9edafa46533ef115b6a04aef6d85d3e9e9bf352a21ed9bf07e9cc92875ce"
+        },
+        "arcsinh": {
+          "ranks_sha256": "0e975090324652ffcc3f81f460f1195cf7e86be38b14bb4706d4f60633b22f64",
+          "gains_sha256": "bf3a8bf9276310f9126c49545259be985a3d1fb54f924f131781d2b690252c8a"
+        },
+        "spikes": {
+          "ranks_sha256": "e06600a92284545095b11b7fb608d704d5472c1530ca99697ad966bde13f6d99",
+          "gains_sha256": "8ce8a33139a657c01ab9cd87c9bf562bf0f27100185dbf6ffe826ed3e019d256"
+        },
+        "dips": {
+          "ranks_sha256": "90fabd5c2e64cf00c2b17e92af88e9e4bf2c7894967d988e2724c94832f7c66d",
+          "gains_sha256": "9bdf855fbf59ade984e23ca838fdfa68357f0a675ec72cf0e5de055d898561e9"
+        }
+      }
+    },
+    {
+      "run_id": "NSW_20190101-20260701_dad9030248e2",
+      "configuration": {
+        "TARGET_REGION": "nsw",
+        "PIPELINE_START_DATE": "2019-01-01T00:00:00",
+        "PIPELINE_END_DATE": "2026-07-01T00:00:00",
+        "FEATURE_SELECTION_START_DATE": "2019-01-01T00:00:00",
+        "FEATURE_SELECTION_END_DATE": "2021-07-01T00:00:00",
+        "TRAIN_START": "2021-07-01T00:00:00",
+        "TRAIN_END": "2023-07-01T00:00:00",
+        "VALID_START": "2023-07-01T00:00:00",
+        "TEST_START": "2024-01-01T00:00:00",
+        "HORIZON_LENGTH_IN_HOURS": 48,
+        "HORIZON_GRANULARITY_IN_MINUTES": 30,
+        "FEATURE_GRANULARITY_IN_MINUTES": 5,
+        "FEATURE_SELECTION_SUBSAMPLE_AMOUNT": 30000,
+        "FEATURES_UNIQUE_RANKED_LIMIT": 100000000,
+        "PRICE_TRANSFORM_SCALE": 100.0,
+        "SPIKE_THRESHOLD": 150.0,
+        "DIP_THRESHOLD": 0.0,
+        "SOURCE_LOOKBACK_DAYS": 400
+      },
+      "source_schema_sha256": {
+        "10_cross_source.parquet": "7bb5bcf41e18525a35380dd6b505325c17dcef91809c9364d9473965546b1155",
+        "1_dispatch_price.parquet": "190f36fba0c83ebe90567a6b358931aec200ebb5b9a1ae2f2e1a64135119e046",
+        "2_dispatch_region_sum.parquet": "f84206f10fea258c0bc0707270ed68f5e550726f66b90860d335045a73c54d4d",
+        "3_generation_fuel.parquet": "a834c8207c1d5a381774dec784e897d3067c832ddfa574673e3b8aaf51cb6a96",
+        "4_STTM_DWGM.parquet": "f06c9143fcfddcccc1e72d44616ba9546170f3d9e0347db0ee0609a0691c1ce0",
+        "5_weather.parquet": "71887be1f9211d822745a4553f615e8b67db2f8bd7b54e8fce2fa7359944730f",
+        "6_1_predispatch_price.parquet": "3b99e9603329753daea68f92f6cfcedda2761a8a9657ec95bb3a35e1aa51b36a",
+        "6_2_predispatch_region_sum.parquet": "3879878767b98098f619dbb3a0659ff31586b68af20bf3e7dd8f2addde4cdbc8",
+        "6_3_predispatch_interconnector.parquet": "66ee88143099faf1b07efed2e31ce48dff041f7039f62bb8287737237ebbfa12",
+        "7_pdpasa_region_solution.parquet": "d5fdbdf4b6b225c54a9c848aa5cb22ae89304fe6f16156d620dfed24b31d5b8a"
+      },
+      "ranking_inputs": {
+        "normal": {
+          "ranks_sha256": "298b7592beb9014da11d1b94e7e60aa160f8a81f45fb5b4f96041e9846cc0c62",
+          "gains_sha256": "b775c51981896edc9e7d00dc7c636a6152aea2a85755042ea1a27f5e66b24833"
+        },
+        "arcsinh": {
+          "ranks_sha256": "88218ade3df41ad068e827c766fa21a2019119a34319c79ee668a8db225ab723",
+          "gains_sha256": "b1df795c51862a6588d8841780210307be6189afd12d82aacdefaefc82ac2504"
+        },
+        "spikes": {
+          "ranks_sha256": "23ef1e055dfd9b92ca756c39b56228d0f887a447cbe0882be6abc3a59c4ad0f4",
+          "gains_sha256": "123a8524da97916ca40c052cebc29bb32b1b4ab93e37fc23417ccfff66510dba"
+        },
+        "dips": {
+          "ranks_sha256": "8b2e41f1f3165fed94d2788321f7bcd784f726e6d73e7a56a3a920e9a15c87e1",
+          "gains_sha256": "e3c828cacbf572f5f9636d498c47af4d385250c468a5c9661ca9f4f29d1a0fc7"
+        }
+      }
+    },
+    {
+      "run_id": "NSW_20190101-20260701_bbf05f310d25",
+      "configuration": {
+        "TARGET_REGION": "nsw",
+        "PIPELINE_START_DATE": "2019-01-01T00:00:00",
+        "PIPELINE_END_DATE": "2026-07-01T00:00:00",
+        "FEATURE_SELECTION_START_DATE": "2021-07-01T00:00:00",
+        "FEATURE_SELECTION_END_DATE": "2023-07-01T00:00:00",
+        "TRAIN_START": "2023-07-01T00:00:00",
+        "TRAIN_END": "2025-07-01T00:00:00",
+        "VALID_START": "2025-07-01T00:00:00",
+        "TEST_START": "2026-01-01T00:00:00",
+        "HORIZON_LENGTH_IN_HOURS": 48,
+        "HORIZON_GRANULARITY_IN_MINUTES": 30,
+        "FEATURE_GRANULARITY_IN_MINUTES": 5,
+        "FEATURE_SELECTION_SUBSAMPLE_AMOUNT": 30000,
+        "FEATURES_UNIQUE_RANKED_LIMIT": 100000000,
+        "PRICE_TRANSFORM_SCALE": 100.0,
+        "SPIKE_THRESHOLD": 150.0,
+        "DIP_THRESHOLD": 0.0,
+        "SOURCE_LOOKBACK_DAYS": 400
+      },
+      "source_schema_sha256": {
+        "10_cross_source.parquet": "7bb5bcf41e18525a35380dd6b505325c17dcef91809c9364d9473965546b1155",
+        "1_dispatch_price.parquet": "190f36fba0c83ebe90567a6b358931aec200ebb5b9a1ae2f2e1a64135119e046",
+        "2_dispatch_region_sum.parquet": "f84206f10fea258c0bc0707270ed68f5e550726f66b90860d335045a73c54d4d",
+        "3_generation_fuel.parquet": "a834c8207c1d5a381774dec784e897d3067c832ddfa574673e3b8aaf51cb6a96",
+        "4_STTM_DWGM.parquet": "f06c9143fcfddcccc1e72d44616ba9546170f3d9e0347db0ee0609a0691c1ce0",
+        "5_weather.parquet": "71887be1f9211d822745a4553f615e8b67db2f8bd7b54e8fce2fa7359944730f",
+        "6_1_predispatch_price.parquet": "3b99e9603329753daea68f92f6cfcedda2761a8a9657ec95bb3a35e1aa51b36a",
+        "6_2_predispatch_region_sum.parquet": "3879878767b98098f619dbb3a0659ff31586b68af20bf3e7dd8f2addde4cdbc8",
+        "6_3_predispatch_interconnector.parquet": "66ee88143099faf1b07efed2e31ce48dff041f7039f62bb8287737237ebbfa12",
+        "7_pdpasa_region_solution.parquet": "d5fdbdf4b6b225c54a9c848aa5cb22ae89304fe6f16156d620dfed24b31d5b8a"
+      },
+      "ranking_inputs": {
+        "normal": {
+          "ranks_sha256": "2fea6d9cbf39730c95bcff7393365c8fe32659cc1809c94ff05b503310db703e",
+          "gains_sha256": "070c081f181c581227042b8088efe6bdee5f9aca4707bcc2a4186b5d74be4fbe"
+        },
+        "arcsinh": {
+          "ranks_sha256": "4ec5521fe749200dc04fc2b84cd38fcce21311f6147217c199853b34a21af615",
+          "gains_sha256": "74fbea8b80ff673bd99c1ddb57f151ca98c6e2a9bdbed91fc71030f4cb89eb78"
+        },
+        "spikes": {
+          "ranks_sha256": "f378206978fa61c466919de849ce7876b83094a50a16f60217dfd8a90a2462c6",
+          "gains_sha256": "b11d67f968de6f5cf95e93eabe06ef97806e885e8c01df0560af7a24b1c14096"
+        },
+        "dips": {
+          "ranks_sha256": "41eaa631922aa0b98e0717159496dd61fb8896576614efa34728b15eeb0f8c41",
+          "gains_sha256": "228bc9c6b8d4ab84306c57f1544059f2c9e5cdbad914dba92c8d5433ce888f03"
+        }
+      }
+    }
+  ]
+}

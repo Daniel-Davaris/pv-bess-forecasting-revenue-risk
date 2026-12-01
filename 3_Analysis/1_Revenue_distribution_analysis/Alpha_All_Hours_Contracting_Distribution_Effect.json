@@ -1,0 +1,11 @@
+{
+  "source": "alpha_hourly_contract_price_risk_annual_inputs.npz and verified dispatch cache",
+  "scenarios": 100,
+  "pooled_days": 36518,
+  "contract": "Fixed arithmetic mean hourly market price applied to actual settlement-adjusted exported MWh. One recurring hour at a time.",
+  "bars": "For each hour, group pooled days by original merchant hourly revenue. Compute the change in each group and divide the pooled total by 100 to obtain mean annual contributions.",
+  "tail": "Exactly 10% of pooled days by weight; ties at the cutoff allocated fractionally and equally. Same day weights apply before and after contracting.",
+  "mean_line": "Sum of both bars for each hour; validated against all 100 annual portfolio outcomes.",
+  "p50_line": "Median of the 100 annual contracted outcomes minus median annual merchant revenue. Not computed by adding or annualising daily medians.",
+  "scope": "Both half-hours summed into each hour. Net energy revenue, unchanged dispatch and import costs; all other hours merchant."
+}

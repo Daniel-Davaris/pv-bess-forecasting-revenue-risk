@@ -1,0 +1,13 @@
+{
+  "source": "/home/ec2-user/energy-toolkit/2_Optimizer/optimizer/2_Optimizer/Optimization_data/configurations/Alpha_seasonal_forecast_MC/run-20261021T143635+1100-100",
+  "scenarios": 100,
+  "observations_per_hour": 36518,
+  "aggregation": "Sum adjacent half-hour net energy revenues within each day and hour, then pool across all days and runs.",
+  "box": "P25 to P75; black median P50; whiskers P5 and P95; purple mean.",
+  "quantile_method": "NumPy linear interpolation.",
+  "tails": "Outside-whisker observations not drawn; all observations included in the mean and exported summary.",
+  "units": "Dollars earned in a one-hour interval on one day; not annual revenue.",
+  "scope": "Original merchant dispatch and settlement, no revenue or price cap.",
+  "overlay": "Average actual hourly settlement-adjusted exported MWh multiplied by the pooled arithmetic mean market price for that hour; gross receipts before import costs. Boxes remain merchant net revenue.",
+  "p10_context": "Aligned bars show recomputed annual P10 change for each single-hour contract. Inset compares pooled 1pm export-weighted merchant capture price in the 10 lowest merchant-revenue years with the fixed 1pm contract price. The weak-year average illustrates the mechanism; the annual P10 ranking is independently computed over all 100 scenarios."
+}

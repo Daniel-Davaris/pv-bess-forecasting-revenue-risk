@@ -1,0 +1,20 @@
+{
+  "source": "Verified dispatch cache of 100 original annual runs",
+  "interval": "5pm\u20136pm: sum of both half-hour intervals, net energy revenue",
+  "pooled_days": 36518,
+  "fixed_contract_price_per_MWh": 316.46481429142443,
+  "top_10_percent_day_share_of_5pm_merchant_revenue": 0.6115059519359293,
+  "fraction_of_days_improved_by_contract": 0.8531409168081494,
+  "mean_annual_change_on_lower_90_percent_days": 153624.92449639054,
+  "mean_annual_change_on_top_10_percent_days": -242436.09125862937,
+  "mean_annual_net_change": -88811.16676223883,
+  "merchant_median_daily_5pm_revenue": 537.8967450570799,
+  "contract_median_daily_5pm_revenue": 1144.0068405955183,
+  "merchant_annual_P50": 1773846.44105,
+  "5pm_contracted_annual_P50": 1658793.605699755,
+  "annual_P10_change": 18636.043106066063,
+  "tail_definition": "Rank pooled days by original merchant 5pm\u20136pm net revenue. Apply that same day membership to both settlement methods.",
+  "annual_contributions": "Sum changes within each pooled day group, divided by 100 scenarios. These are mean annual contributions, not changes in annual quantiles.",
+  "scope": "Only 5pm\u20136pm exports contracted; other hours merchant. Same export volumes, dispatch and import costs. Quantile curves independently rank each distribution; equal percentiles need not represent the same day.",
+  "display": "Daily curve stops at P99 for readability; all days including the highest 1% enter the calculations."
+}

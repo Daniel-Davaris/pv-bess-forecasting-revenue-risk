@@ -1,0 +1,40 @@
+{
+  "legend_labels": {
+    "Alpha": "asset"
+  },
+  "base_font_size": 8,
+  "line_colors": {
+    "P50": "#DA0000",
+    "P5": "#FF5E00",
+    "P95": "#FF5E00",
+    "Alpha": "#4DFF32"
+  },
+  "line_styles": {
+    "P50": "-",
+    "P5": "--",
+    "P95": "--",
+    "Alpha": "-"
+  },
+  "legend_order": [
+    "P95",
+    "P50",
+    "P5",
+    "Alpha"
+  ],
+  "density_colors": [
+    "#2E5CE6",
+    "#6C2BD9",
+    "#B02E9A",
+    "#F0603C"
+  ],
+  "fan_colors": [
+    "#060E55",
+    "#0952D8",
+    "#19B18B",
+    "#0CF5BA"
+  ],
+  "scatter_color": "#202020",
+  "scatter_size": 3,
+  "scatter_alpha": 0.35,
+  "scatter_jitter_fraction": 0.8
+}

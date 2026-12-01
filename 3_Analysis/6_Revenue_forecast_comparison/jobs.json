@@ -1,0 +1,322 @@
+[
+  {
+    "case": "Alpha_perfect_2022",
+    "year": 2022,
+    "method": "perfect",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_perfect_2022/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Alpha_ml_2022",
+    "year": 2022,
+    "method": "ml",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_ml_2022/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Alpha_operating_protocol_2022",
+    "year": 2022,
+    "method": "operating_protocol",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_operating_protocol_2022/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Alpha_naive_2022",
+    "year": 2022,
+    "method": "naive",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_naive_2022/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Bravo_perfect_2022",
+    "year": 2022,
+    "method": "perfect",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_perfect_2022/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Bravo_ml_2022",
+    "year": 2022,
+    "method": "ml",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_ml_2022/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Bravo_operating_protocol_2022",
+    "year": 2022,
+    "method": "operating_protocol",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_operating_protocol_2022/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Bravo_naive_2022",
+    "year": 2022,
+    "method": "naive",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_naive_2022/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Alpha_perfect_2023",
+    "year": 2023,
+    "method": "perfect",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_perfect_2023/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Alpha_ml_2023",
+    "year": 2023,
+    "method": "ml",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_ml_2023/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Alpha_operating_protocol_2023",
+    "year": 2023,
+    "method": "operating_protocol",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_operating_protocol_2023/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Alpha_naive_2023",
+    "year": 2023,
+    "method": "naive",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_naive_2023/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Bravo_perfect_2023",
+    "year": 2023,
+    "method": "perfect",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_perfect_2023/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Bravo_ml_2023",
+    "year": 2023,
+    "method": "ml",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_ml_2023/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Bravo_operating_protocol_2023",
+    "year": 2023,
+    "method": "operating_protocol",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_operating_protocol_2023/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Bravo_naive_2023",
+    "year": 2023,
+    "method": "naive",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_naive_2023/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Alpha_perfect_2024",
+    "year": 2024,
+    "method": "perfect",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_perfect_2024/inputs/inputs.json",
+    "intervals": 17568
+  },
+  {
+    "case": "Alpha_ml_2024",
+    "year": 2024,
+    "method": "ml",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_ml_2024/inputs/inputs.json",
+    "intervals": 17568
+  },
+  {
+    "case": "Alpha_operating_protocol_2024",
+    "year": 2024,
+    "method": "operating_protocol",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_operating_protocol_2024/inputs/inputs.json",
+    "intervals": 17568
+  },
+  {
+    "case": "Alpha_naive_2024",
+    "year": 2024,
+    "method": "naive",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_naive_2024/inputs/inputs.json",
+    "intervals": 17568
+  },
+  {
+    "case": "Bravo_perfect_2024",
+    "year": 2024,
+    "method": "perfect",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_perfect_2024/inputs/inputs.json",
+    "intervals": 17568
+  },
+  {
+    "case": "Bravo_ml_2024",
+    "year": 2024,
+    "method": "ml",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_ml_2024/inputs/inputs.json",
+    "intervals": 17568
+  },
+  {
+    "case": "Bravo_operating_protocol_2024",
+    "year": 2024,
+    "method": "operating_protocol",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_operating_protocol_2024/inputs/inputs.json",
+    "intervals": 17568
+  },
+  {
+    "case": "Bravo_naive_2024",
+    "year": 2024,
+    "method": "naive",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_naive_2024/inputs/inputs.json",
+    "intervals": 17568
+  },
+  {
+    "case": "Alpha_perfect_2025",
+    "year": 2025,
+    "method": "perfect",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_perfect_2025/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Alpha_ml_2025",
+    "year": 2025,
+    "method": "ml",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_ml_2025/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Alpha_operating_protocol_2025",
+    "year": 2025,
+    "method": "operating_protocol",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_operating_protocol_2025/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Alpha_naive_2025",
+    "year": 2025,
+    "method": "naive",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_naive_2025/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Bravo_perfect_2025",
+    "year": 2025,
+    "method": "perfect",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_perfect_2025/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Bravo_ml_2025",
+    "year": 2025,
+    "method": "ml",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_ml_2025/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Bravo_operating_protocol_2025",
+    "year": 2025,
+    "method": "operating_protocol",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_operating_protocol_2025/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Bravo_naive_2025",
+    "year": 2025,
+    "method": "naive",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_naive_2025/inputs/inputs.json",
+    "intervals": 17520
+  },
+  {
+    "case": "Alpha_perfect_2026",
+    "year": 2026,
+    "method": "perfect",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_perfect_2026/inputs/inputs.json",
+    "intervals": 8688
+  },
+  {
+    "case": "Alpha_ml_2026",
+    "year": 2026,
+    "method": "ml",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_ml_2026/inputs/inputs.json",
+    "intervals": 8688
+  },
+  {
+    "case": "Alpha_operating_protocol_2026",
+    "year": 2026,
+    "method": "operating_protocol",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_operating_protocol_2026/inputs/inputs.json",
+    "intervals": 8688
+  },
+  {
+    "case": "Alpha_naive_2026",
+    "year": 2026,
+    "method": "naive",
+    "asset": "Alpha",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Alpha_naive_2026/inputs/inputs.json",
+    "intervals": 8688
+  },
+  {
+    "case": "Bravo_perfect_2026",
+    "year": 2026,
+    "method": "perfect",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_perfect_2026/inputs/inputs.json",
+    "intervals": 8688
+  },
+  {
+    "case": "Bravo_ml_2026",
+    "year": 2026,
+    "method": "ml",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_ml_2026/inputs/inputs.json",
+    "intervals": 8688
+  },
+  {
+    "case": "Bravo_operating_protocol_2026",
+    "year": 2026,
+    "method": "operating_protocol",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_operating_protocol_2026/inputs/inputs.json",
+    "intervals": 8688
+  },
+  {
+    "case": "Bravo_naive_2026",
+    "year": 2026,
+    "method": "naive",
+    "asset": "Bravo",
+    "input_path": "/home/ec2-user/energy-toolkit/3_Analysis/6_Revenue_forecast_comparison/cases/Bravo_naive_2026/inputs/inputs.json",
+    "intervals": 8688
+  }
+]

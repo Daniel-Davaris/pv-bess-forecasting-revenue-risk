@@ -1,0 +1,13 @@
+{
+  "basis": "Renewable generation (storage-adjusted)",
+  "assets": [
+    "Alpha",
+    "Bravo"
+  ],
+  "eligible_mwh_formula": "PV_to_grid + PV_to_battery - (1 - MLF) * (PV_to_grid + PV_to_battery * eta_pv_charge * eta_discharge)",
+  "revenue_formula": "eligible_MWh * asset_LGC_price_at_generation",
+  "notes": "Both assets use renewable generation after curtailment, including solar charging, with network-loss adjustment on direct and estimated eventual solar-battery exports. Grid charging/discharging earns no LGCs and does not subtract solar entitlement. Generation-time accrual assumes the solar input is net of solar auxiliaries, uses the configured PV injection factor as the MLF proxy, and assumes stored solar is eventually exported at current battery efficiencies. This is a CER-informed modelling approximation, not verified site certificate reconciliation. Existing asset-specific LGC prices are retained.",
+  "boundary_limitation": "The network adjustment on stored solar is accrued at charging, not actual export; quarter/year boundary inventory and subsequent efficiency or MLF changes can differ from metered certificate-period quantities.",
+  "reference": "https://cer.gov.au/schemes/renewable-energy-target/large-scale-renewable-energy-target/large-scale-generation-certificates/calculate-large-scale-generation-certificate-entitlements/sub-metering-lgc-methodology-power-stations-utility-scale-battery-energy-storage-system",
+  "reference_checked_utc": "2026-10-15"
+}

@@ -1,0 +1,7 @@
+{
+  "run_directory": "/home/ec2-user/energy-toolkit/2_Optimizer/optimizer/2_Optimizer/Optimization_data/configurations/Alpha_seasonal_forecast_MC/run-20261021T143635+1100-100",
+  "status": "complete",
+  "scenarios": 100,
+  "workers": 32,
+  "observations": 1752864
+}
